@@ -220,7 +220,7 @@ Project development, technical research, competition implementation, custom regu
 ### Special Thanks
 
 - [**Nissin (nissindiaz)**](https://github.com/nissindiaz) — Technical contributions to competition systems, calendar patches, Brazilian competitions and modern CONMEBOL competition formats.
-- **Pedro Mendes** — Special thanks for his contributions and support to the project.
+- [**Pedro Mendes**] (https://github.com/Pmendes38) — Special thanks for his contributions and support to the project.
 
 ### FL Mod Studio — Upstream Project
 
