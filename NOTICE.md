@@ -15,3 +15,5 @@ The runtime additions derive from Matozanato and the FL Mod Studio contributors.
 BobZ96 contributed the append-only database checks and the offline international club tournament simulator. The reader in capacity/formato.py is adapted from Matozanato’s MIT-licensed pesdb and fl26world at 6501935. The public tests use synthetic inputs.
 
 The BobZ96 comparison and scoreboard utilities contain source only. The AFP text property interpretation credits szneto, EvoWeb discussion 107580. No third-party asset library or database is distributed.
+
+The offline host is derived from the Matozanato FL Mod Studio Swiss engine with BobZ96 competition extensions and contributions from Nissin (nissindiaz, #147). The public edition replaces protected data and executable signatures, disables installation and provides a synthetic test program. The original filename fl26swiss.c is retained for source continuity. Powered by FL ModStudio.

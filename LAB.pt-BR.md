@@ -31,3 +31,5 @@ Abra o Developer PowerShell x64 do Visual Studio 2022 com as ferramentas de comp
 Os exemplos validam classificação, agendamento e recuperação fora do jogo. A integração depende do módulo principal específico do jogo. Não instale a DLL de teste como módulo do Football Life.
 
 [Testes adicionais do comparador de bases e das ferramentas de placar](utilities/README.md)
+
+[Enviar o calendário JSON ao motor em C e conferir as partidas](host/README.md)

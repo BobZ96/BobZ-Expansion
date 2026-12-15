@@ -20,3 +20,5 @@ Regulation slot mapper, exhaustive key checks, JSON vectors and a single-provide
 Added ten-table validation, the eight-season international tournament example and a standalone check for Conference League venues.
 
 Added [database matching and scoreboard container tools](utilities/README.md) with synthetic tests and fresh output paths.
+
+Published the [offline competition host](host/README.md), its C export reference, JSON-to-native schedule example and continental handoff tests. No runtime installer is included.

@@ -1,5 +1,7 @@
 # How the competition host extends FL Mod Studio
 
+[Compile the source edition offline](../host/README.md) · [Export reference](../host/EXPORTS.md)
+
 Powered by FL ModStudio. Matozanato and the Studio contributors provide the underlying competition runtime. BobZ96 adds a second layer for competition ownership, calendars, participant handoff and career screens. See [credits](../NOTICE.md).
 
 This is a source walkthrough of the development host. The [six-module build](../runtime/README.md) stops before this layer. The private host combines executable-specific checks and world-specific participant tables with the dispatch code. Emptying those tables changes behavior. The public [competition library](README.md) exercises selected rules in isolation and cannot serve as fl26brasil.dll.

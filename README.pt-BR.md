@@ -14,7 +14,7 @@
 
 [Compilar seis módulos](runtime/README.md) · [Calendário](calendar/README.md) · [Persistência da copa](persistence/README.md)
 
-[Estaduais e Copa Verde](native/BRAZIL.md) · [Integração do motor](native/HOST.md) · [Virada de temporada](calendar/SEASON.md)
+[Estaduais e Copa Verde](native/BRAZIL.md) · [Integração do motor](native/HOST.md) · [Compilar o motor de competições sem abrir o jogo](host/README.md) · [Virada de temporada](calendar/SEASON.md)
 
 </div>
 

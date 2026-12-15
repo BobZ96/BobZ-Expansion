@@ -1,5 +1,7 @@
 # Rebuild six runtime modules
 
+[Compile the source edition offline](../host/README.md) · [Export reference](../host/EXPORTS.md)
+
 [Verify the Conference League draw without any game files](SWISS.md)
 
 Powered by FL ModStudio · [Changes and credits](../NOTICE.md)
