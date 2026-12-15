@@ -4,7 +4,7 @@ Powered by FL ModStudio · [Matozanato and contributors](../NOTICE.md) · BobZ96
 
 This source edition runs the competition code in a Windows console program. The executable reads a schedule from standard input, registers it through the native grid function and prints the result. You need no game files, Sider, player database or existing career.
 
-**Do not install this build.** The reference host runs as a second instance of the Swiss engine. Executable checks and private sport data have been removed or replaced. Both installation entry points return 9 and DLL initialization rejects loading. Keep the [runtime rebuild](../runtime/README.md) separate. These sources cannot reproduce an installable production DLL.
+**Do not install the offline console build.** The reference host runs as a second instance of the Swiss engine. Executable checks and private sport data have been removed or replaced. Both installation entry points return 9 and DLL initialization rejects loading. Keep the [runtime rebuild](../runtime/README.md) separate. To compile a separate DLL with local inputs, use the [private native build](NATIVE.md).
 
 ## Run the complete offline example
 

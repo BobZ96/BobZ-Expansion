@@ -24,3 +24,5 @@ Added [database matching and scoreboard container tools](utilities/README.md) wi
 Published the [offline competition host](host/README.md), its C export reference, JSON-to-native schedule example and continental handoff tests. No runtime installer is included.
 
 Added [private host compilation](host/NATIVE.md), shared participant mapping for Join and the host, DLL checks and Lua registration against the reconstructed host.
+
+BobZ96 adapted the Studio chain and guards by Matozanato and added career selectors, ceremony routing, display year and body part resolution. See [chain](chain/README.md), [career](career/README.md), [year](year/README.md) and [body](body/README.md). Powered by FL ModStudio.
