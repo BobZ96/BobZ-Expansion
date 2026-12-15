@@ -1,0 +1,37 @@
+# Engineering notebook
+
+## From an empty slot to a playable season
+
+    configuration -> eligibility snapshot -> ordered exchanges
+                  -> fixture validation -> registration -> calendar
+                  -> season state -> reload and reconciliation
+
+Only the exchange and fixture inputs have a public adapter. Resolve eligibility and tie breakers first. For a regional qualifier feeding a national cup, freeze the final regional rankings, remove already qualified participants, fill each vacancy once and reject an undersized field. Save the decisions before applying exchanges. A later replay must reproduce the same field even if rankings have changed. These are integration requirements.
+
+We chose JSON compiled offline into integer vectors. This keeps parsing and allocation outside the match loop and leaves the native calling convention intact. Generated headers would require a rebuild per edit. Runtime scripting would add a second validation path. Keep native buffers alive until the consumer has finished. Do not infer persistence from a successful registration.
+
+## Capacity experiments
+
+| Structure | Observation on historical builds | Reproduction or failure test |
+|---|---|---|
+| Regulation key | Low 10 bits identify the parent and six more encode a phase. All 1023 nonzero primary values were occupied in the surveyed world. | Enumerate every unsigned 16-bit value with check.c. Parent zero provides 62 additional codes paired by odd/even phase index. Leave zero and index 63 unused for new pairs. 65535 is a sentinel. |
+| Entry sort key | Six bits for the zero-based order leave ten for the competition in a 16-bit key. Widening writers alone leaves stale readers. | Compare sorting (1,1) and (1025,1) under a 16-bit mask. Both produce 64. Repeat with 32-bit keys throughout registration, sorting, field selection and builder checks. The design admits 4095 as the largest CID. The next 12-bit field is a static bound, not a playable count. |
+| Career copies | 8000 team slots truncated 11944 records for 7518 clubs. The experimental profile reserves 16000 records and 16384 coaching slots. | Sum the records per club before allocation. Compare registration counts before and after career creation. Slot counts do not predict distinct club capacity. |
+| Growth | Large player keys fell back to profile zero. A 262144-entry trial assigned individual profiles to 184616 observed instances. | Test the last valid key and the first overflow. Compare distributions by age and sample size. Small strata failed the statistical gate. The player-career special key remains unverified. |
+| Match rows | 131000 rows with a 16-bit reference permit aliases 65536 apart. | Allocate a pair of synthetic rows that share the low word. Reject simultaneous use in one regulation. A prior career run guarded 65039 allocations. Recycling seasons older than the previous year needs an independent replay. |
+| Calendar | A bench build increased registrations from 96 to 128 and menu phases from 192 to 256. The group view displayed eight rows. | Test the last accepted entry and one more. Equal field sizes under one regulation can collide. Check actual fixtures after registration. |
+| League list | Two historical consumers silently truncated beyond 512 entries. | Compare submitted and returned lengths at 511, 512 and 513. Reject overflow before writing. |
+
+The slot mapper returns FL27_REG_SLOTS for an unsupported key. Never index an array with that result. The 31 pairs measure encoding space only. They do not increase the league list or calendar capacity.
+
+## Career regression protocol
+
+Use a synthetic world and two independent save copies. Advance across a promotion boundary in Master League and Become a Legend. Compare eligible entrants, round dates, low-word aliases and fixture counts. Reload an earlier same-year save in the same process and again after a restart. Historical builds could skip initialization on the first path. Repeat with missing and duplicate sidecars. Stop on inconsistent state. A 16-bit first-participant field can truncate keys above 65535 even when the input adapter accepts them. No native compatibility claim is made here.
+
+## LoadingFix and Mod Studio 0.5.0
+
+Upstream revision c0b8844463ea6c64b86bb08c20e335d2a6db030b reimplemented database wait removal, tactics search, player indexing and two career creation hashes in fl26compcache. Loading both providers risks duplicate changes even when one loads early. Use one owner.
+
+In PowerShell run `'fl26perf_boot.lua','fl26compcache.lua','fl26perf.lua' | python -IB profile_plan.py 0.5.0`. Only fl26compcache.lua should reach stdout. The planner accepts one Lua basename per line, preserves unrelated order and removes the two performance loaders and LoadingFix. This sacrifices other FL26Perf features. Unknown versions, duplicate retained modules and missing compcache fail before output. Running it twice yields the same list.
+
+The version is supplied by the caller. Use only with a fresh profile from the named upstream revision. This tool cannot inspect an installed DLL, aliases, indirect loaders or an active process. Do not combine it with an existing performance pack. If the list fails, verify basenames and version before generating a new profile. No native co-loading is supported.
