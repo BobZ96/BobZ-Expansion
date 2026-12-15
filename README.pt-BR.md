@@ -1,6 +1,6 @@
 <div align="center">
 
-**BOBZ96　/　FOOTBALL SIMULATION MODDING**
+![BobZ MegaPack CONMEBOL](bobz-conmebol.png)
 
 # BobZ Expansion
 
@@ -18,11 +18,11 @@
 
 Como um campeão estadual pode conquistar uma vaga nacional se já disputará uma divisão superior na próxima temporada? Questões assim orientaram o desenvolvimento do MegaPack CONMEBOL. O BobZ Expansion compartilha as regras e o código dessas decisões para que outros criadores possam construir suas próprias pirâmides.
 
-| Competições | Clubes | Países | Sistemas estaduais brasileiros |
+| Competições no mundo | Clubes do BobZ CONMEBOL | Países da expansão | Sistemas estaduais brasileiros |
 |---:|---:|---:|---:|
-| **478** | **7.494** | 10 | 27 |
+| **478** | **2.593** | 10 | 27 |
 
-Escopo do MegaPack informado pelo projeto. Este repositório distribui módulos selecionados em código-fonte, guias e exemplos fictícios. Os números descrevem o projeto de origem e não medem a cobertura dos testes em jogo.
+O mundo completo reúne **7.494 clubes**. O BobZ MegaPack CONMEBOL inclui **2.593** em dez países. Os outros **4.901** vêm do **GigaPack do [Matozanato](https://github.com/Matozanato)**.
 
 **Argentina · Bolívia · Brasil · Chile · Colômbia · Equador · Paraguai · Peru · Uruguai · Venezuela**
 
