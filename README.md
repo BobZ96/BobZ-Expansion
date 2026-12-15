@@ -12,7 +12,7 @@
 
 **[▶ Play the MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Build your own leagues](WORLD.md)　·　[First league · offline tutorial](LAB.md)**
 
-[Build six modules](runtime/README.md) · [Calendar](calendar/README.md) · [Cup saves](persistence/README.md)
+[Build seven DLLs with local inputs](host/NATIVE.md) · [Calendar](calendar/README.md) · [Cup saves](persistence/README.md)
 
 [State leagues and Copa Verde](native/BRAZIL.md) · [Host internals](native/HOST.md) · [Compile the competition host offline](host/README.md) · [Season rollover](calendar/SEASON.md)
 

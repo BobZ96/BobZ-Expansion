@@ -17,3 +17,5 @@ BobZ96 contributed the append-only database checks and the offline international
 The BobZ96 comparison and scoreboard utilities contain source only. The AFP text property interpretation credits szneto, EvoWeb discussion 107580. No third-party asset library or database is distributed.
 
 The offline host is derived from the Matozanato FL Mod Studio Swiss engine with BobZ96 competition extensions and contributions from Nissin (nissindiaz, #147). The public edition replaces protected data and executable signatures, disables installation and provides a synthetic test program. The original filename fl26swiss.c is retained for source continuity. Powered by FL ModStudio.
+
+The optional private build binds the host to locally supplied inputs. Its field manifest stores offsets, lengths and digests. The replacement routines implement the result strip, slot and table checks, squad guards, panel widths, transfer window and tournament access changes. No original game binary or generated source is distributed.

@@ -12,7 +12,7 @@
 
 **[▶ Jugar al MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Crear tus propias ligas](WORLD.md)　·　[Primera liga · tutorial sin el juego](LAB.es.md)**
 
-[Compilar seis módulos](runtime/README.md) · [Calendario](calendar/README.md) · [Guardado de la copa](persistence/README.md)
+[Compilar siete DLL con archivos locales](host/NATIVE.md) · [Calendario](calendar/README.md) · [Guardado de la copa](persistence/README.md)
 
 [Ligas estatales y Copa Verde](native/BRAZIL.md) · [Integración del motor](native/HOST.md) · [Compilar el motor de competiciones sin abrir el juego](host/README.md) · [Cambio de temporada](calendar/SEASON.md)
 

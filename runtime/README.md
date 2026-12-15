@@ -6,7 +6,7 @@
 
 Powered by FL ModStudio · [Changes and credits](../NOTICE.md)
 
-This developer build produces six DLLs and eight Lua files in a new private directory. It stops before installation. The full fl26brasil host, a compatible world and capacity settings are still required to play. Keep generated files out of Git.
+Use [the native build guide](../host/NATIVE.md) to add the seventh DLL and apply a shared participant mapping. The default developer build produces six DLLs and eight Lua files in a new private directory. It stops before installation. The full fl26brasil host, a compatible world and capacity settings are still required to play. Keep generated files out of Git.
 
 ## Reproduce the build
 

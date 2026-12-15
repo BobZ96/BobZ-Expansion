@@ -12,7 +12,12 @@ cli = argparse.ArgumentParser(description=__doc__)
 for key in ("game", "pack_modules", "studio_clone", "zig15", "zig16", "output"):
     cli.add_argument(key, type=lambda x: Path(x).resolve())
 cli.add_argument("--world", default="_Example")
+cli.add_argument("--with-host", action="store_true", help="Compile the private host in a separate directory")
+cli.add_argument("--team-map", type=lambda x: Path(x).resolve())
 args = cli.parse_args()
+if args.team_map and not args.with_host:
+    cli.error("--team-map requires --with-host so both modules use the same keys")
+options = ["--team-map", args.team_map] if args.team_map else []
 out = args.output
 
 
@@ -26,7 +31,7 @@ def check(path, digest):
 
 
 def build(component, *params):
-    run(sys.executable, "-B", ROOT/component/"build.py", *params, out/component)
+    run(sys.executable, "-B", ROOT/component/"build.py", *params, out/component, *(options if component=="join" else []))
 
 
 check(args.game, "b95b754394cc03e81c43038fd5dc6a47ca0f00f524694c89859d32ffac2be57b")
@@ -66,4 +71,9 @@ for name in ("fl26match", "fl26swiss", "fl26clubs", "fl26confgroups", "fl26compt
     src.write_bytes(subprocess.check_output(["git", "-C", args.studio_clone, "show", PIN + ":" + rel]))
     run("git", "-c", "core.autocrlf=false", "apply", "--unidiff-zero", runtime/(name+".patch"), cwd=stage)
     shutil.copyfile(src, modules/src.name)
-print("Private module subset built. Review the host and world prerequisites before use.")
+if args.with_host:
+    run(sys.executable, "-B", ROOT/"host/native_build.py", args.game, modules/"fl26swiss.dll",
+        args.zig15, out/"host", *options)
+    print("Host built separately under host/. No installation performed.")
+else:
+    print("Private module subset built. Review the host and world prerequisites before use.")

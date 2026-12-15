@@ -341,3 +341,12 @@
 !/host/src/virada_argentina.h
 !/host/src/virada_swiss.h
 !/host/src/zsplits_i1.h
+
+!/host/NATIVE.md
+!/host/host_fields.py
+!/host/host_fields.json
+!/host/native_build.py
+!/host/slots.py
+!/host/slots.json
+!/host/test_slots.py
+!/host/verify_native.py

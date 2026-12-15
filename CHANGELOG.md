@@ -22,3 +22,5 @@ Added ten-table validation, the eight-season international tournament example an
 Added [database matching and scoreboard container tools](utilities/README.md) with synthetic tests and fresh output paths.
 
 Published the [offline competition host](host/README.md), its C export reference, JSON-to-native schedule example and continental handoff tests. No runtime installer is included.
+
+Added [private host compilation](host/NATIVE.md), shared participant mapping for Join and the host, DLL checks and Lua registration against the reconstructed host.

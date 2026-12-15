@@ -37,7 +37,7 @@ if arg[2]=="native" then
     end
     assert(load_config,"Run the source loader with debug symbols")
     local join=assert(ffi.C.GetModuleHandleA("fl26join.dll"))
-    local sample=assert(ffi.C.GetModuleHandleA("competition.dll"))
+    local sample=assert(ffi.C.GetModuleHandleA(arg[3] or "competition.dll"))
     load_config(join,plan.join)
     load_config(sample,plan.swiss)
     assert(not pcall(load_config,join,{{"fl26_join_chain_fields",{1024}}}))

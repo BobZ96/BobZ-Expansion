@@ -1,8 +1,13 @@
 from pathlib import Path
 import re,subprocess,sys,hashlib
-if len(sys.argv)!=5:
+mapping = {}
+if len(sys.argv) == 7 and sys.argv[5] == "--team-map":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"host"))
+    from slots import load_mapping, translate
+    mapping = load_mapping(Path(sys.argv[6]))
+elif len(sys.argv)!=5:
     sys.exit("build.py FL_2027.exe fl26swiss.dll zig.exe NEW_PRIVATE_DIR")
-game,swiss,zig,out=[Path(p).resolve() for p in sys.argv[1:]]
+game,swiss,zig,out=[Path(p).resolve() for p in sys.argv[1:5]]
 def verified(path,digest):
     b=path.read_bytes()
     if hashlib.sha256(b).hexdigest()!=digest:
@@ -21,6 +26,8 @@ out.mkdir()
 for f in (Path(__file__).parent/'src').iterdir():
     if f.suffix in {'.h','.c','.lua'}:
         code=re.sub(r'@(GAME|SWISS)_(\d+)_(\d+)@',substitute,f.read_text(encoding='utf8'))
+        if mapping and f.suffix in {".c", ".h"}:
+            code = translate(code, mapping)
         (out/f.name).write_text(code,encoding='utf8')
 def run(*args):
     subprocess.run(args,check=True,cwd=out)

@@ -44,3 +44,5 @@ Edit PAIS_FIRST, PAIS_LAST, PB_TURNO and both ACCESS constants at the top of the
 ## Verification
 
 The source derives from the installed loader with SHA-256 033a3b0606f15bb8c953b092e4b12703337adad335160b8882ab2a0464c130ef. LuaJIT matched 1683 combinations of tournament, phase and leg against its original knockout policy. An offline process preloaded the locally built fl26join.dll and competition.dll, then ran test_loader.lua with native as its second argument. The actual FFI dispatcher accepted both example calls and rejected an invalid chain key. These checks exclude the Sider startup sequence, game memory changes and career persistence.
+
+The [private host workflow](../host/NATIVE.md) can run the same FFI check against the reconstructed fl26brasil.dll. It does not call the installer.
