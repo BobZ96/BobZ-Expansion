@@ -433,3 +433,9 @@
 !/pk32/pk32_lookup.h
 !/pk32/README.md
 !/pk32/test_pk32.c
+
+!/calendar/REPLAY.md
+!/runtime/compare.py
+!/runtime/COMPATIBILITY.md
+!/pk32/test_integrated.c
+!/pk32/integrate.py

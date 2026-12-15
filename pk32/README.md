@@ -41,3 +41,17 @@ zig cc -O2 -I../studio050/tools/native pk32/compare_studio.c -o ../compare_pk32.
 ~~~
 
 The expected output reports 21 and 65536 respectively. A changed result requires reviewing the pinned source and the assumed record layout. The [lookup core](pk32_lookup.h) retains the original decision functions with caller-supplied parameters and alignment-safe key reads. This edition omits installation code, executable signatures, protected input files and binaries. These tests establish offline behavior only. They do not certify the Game Plan screen, concurrent updates or compatibility with later Studio revisions.
+
+## Build a private Studio 0.5.0 provider
+
+Use the clean pinned checkout above, Python 3.11+ and Zig 0.15.2 on Windows x64. Run from the BobZ Expansion root with a fresh sibling directory outside both repositories and all installations.
+
+~~~powershell
+python -B pk32/integrate.py ../studio050/tools/native/fl26match.c ../tools/zig.exe ../pk32-private
+~~~
+
+[The builder](integrate.py) normalizes CRLF and checks the full Studio source SHA-256 before applying three insertions to a private copy. It includes the joint BobZ96 and Pedro Mendes lookup core, copies the verified Studio capacity at initialization and asks for an exact overflow match after the Studio null checks. A miss returns control to the existing Studio lookup. Only word 65535 enters the new branch. Matozanato and contributors retain attribution for the underlying Studio provider. Keep generated sources and binaries private.
+
+[The integrated test](test_integrated.c) initializes the synthetic capacity and null sentinel directly. It calls the modified Studio pl_key, expects the extended row twice, checks ordinary and empty keys, clears the extended row to force fallback, then restores it. Expect "Studio + PK32 lookup passed" and fl26match.dll after successful compilation. A source mismatch requires a new review of layout and insertion points. Keep the digest check enabled.
+
+This experiment builds one provider, without installing it. Never combine providers for the same lookup. The historical standalone installer, match-context routing and dummy helper are outside this integration. No result here certifies the runtime initialization path, concurrent writes, Game Plan screen or a career reload. A future isolated trial should compare lineup identity before and after reload and check both sides in Game Plan.

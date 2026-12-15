@@ -18,7 +18,7 @@
 
 </div>
 
-[Matriz de componentes e validação](COMPONENTS.md)
+[Matriz de componentes e validação](COMPONENTS.md) · [Compatibilidade com o Studio 0.5.0](runtime/COMPATIBILITY.md) · [Revisão da temporada](calendar/REPLAY.md)
 
 ## Das ligas estaduais às copas continentais
 
@@ -103,7 +103,7 @@ Para suporte ao jogador, use o Discord. Para comunicar um problema no código, i
 | [BobZ96](https://github.com/BobZ96) | Arquitetura e integração |
 | [Matozanato](https://github.com/Matozanato) · FL Mod Studio | Editor, construção de mundos e execução no jogo |
 | [Nissin / nissindiaz](https://github.com/nissindiaz) | Copas de regulamento único, Séries C/D, chaveamento e painéis de fases |
-| [Pedro Mendes](https://github.com/Pmendes38) | Contribuições e apoio ao projeto |
+| [Pedro Mendes](https://github.com/Pmendes38) | Contribuições e apoio ao projeto · [FL26PK32Fix](pk32/README.md) |
 | juce · nesa24 | Sider 7 |
 | Crow / KonEllin | Pesquisa sobre avanço rápido |
 | SmokePatch | Football Life |

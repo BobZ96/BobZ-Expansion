@@ -81,3 +81,5 @@ Keep each career and its sidecars together. Equal timestamps, copied files and i
 ## What would establish native compatibility?
 
 In a separate disposable test environment, compare a season transition with a cold reload and a same-process rewind. Capture the opening field, ranks, entrants per phase, two-leg spacing and each club's bookings before and after. Repeat with two careers sharing divisions but different qualifiers. Check that each round appears exactly once, played results remain intact and the next draw triggers another conflict check. These remain native acceptance criteria. The offline tests alone cannot certify a playable career.
+
+Continue with the [four-case replay and two-season acceptance procedure](REPLAY.md).

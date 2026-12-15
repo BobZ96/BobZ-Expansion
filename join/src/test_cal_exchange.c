@@ -42,6 +42,23 @@ static void check_brazil_state_feed(void)
   assert(br_state_moves[0].after_count[0] == 10 && br_state_moves[0].after_count[1] == 6);
   assert(!memcmp(br_state_moves[0].after[0], new_upper, sizeof new_upper));
   assert(!memcmp(br_state_moves[0].after[1], new_lower, sizeof new_lower));
+  /* The host fills each four-team list before opening its gate.
+     Test the Join half only. Closed gates require a native club list. */
+  const uint32_t late[] = {901, 1, 140000, 902, 1, 140001};
+  assert(fl26_join_rlate(late, 6) == 2);
+  assert(g_rlate_cl[0][0] == ((uint32_t)140000 << 14));
+  assert(g_rlate_cl[1][0] == ((uint32_t)140001 << 14));
+  assert(!fl26_join_late_open(903));
+  for (int i = 0; i < 2; ++i) {
+    assert(fl26_join_late_open(901 + i) == 1);
+    assert(g_rlate_open[i] == 1);
+    assert(rlate_door(901 + i) == 0);
+    assert(g_rlate_open[i] == 0);
+  }
+  assert(!memcmp(br_state_moves[0].after[0], new_upper, sizeof new_upper));
+  assert(!memcmp(br_state_moves[0].after[1], new_lower, sizeof new_lower));
+  assert(fl26_join_rlate(NULL, 0) == 0);
+  puts("Join: two late entries consumed once, promotion lists unchanged.");
   assert(br_state_feed_rule(&br_state_rules[0], brazil_state_table) == 3);
   puts("Brasil: classificação estadual e acessos da divisão inferior publicados pelo leitor.");
 }

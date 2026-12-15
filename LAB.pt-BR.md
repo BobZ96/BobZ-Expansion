@@ -17,7 +17,7 @@ Faça uma cópia do exemplo. Troque flags por 0 e repita o segundo comando apont
 
 ## Execute as regras em C
 
-Abra o Developer PowerShell x64 do Visual Studio 2022 com as ferramentas de compilação de C++. Rode `python -B verify_offline.py` na raiz. O [verificador](verify_offline.py) compila nove programas em C numa pasta temporária e executa oito conjuntos de testes em Python. Se o comando cl não for encontrado, abra o terminal de desenvolvimento ou faça só a etapa em Python.
+Abra o Developer PowerShell x64 do Visual Studio 2022 com as ferramentas de compilação de C++. Rode `python -B verify_offline.py` na raiz. O [verificador](verify_offline.py) compila onze programas em C numa pasta temporária e executa onze conjuntos de testes em Python. Se o comando cl não for encontrado, abra o terminal de desenvolvimento ou faça só a etapa em Python.
 
 ## Monte sua temporada
 

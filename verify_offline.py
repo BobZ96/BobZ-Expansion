@@ -10,10 +10,12 @@ ROOT = Path(__file__).resolve().parent
 PYTHON = ("test_tools.py", "capacity/test_audit.py", "countries/test_clubes.py",
           "runtime/test_swiss.py", "calendar/test_audit_calendar.py", "national/test_mundial.py",
           "national/test_routes.py",
-          "capacity/test_assemble.py")
+          "capacity/test_assemble.py", "host/test_slots.py", "utilities/test_matching.py",
+          "utilities/audio/test_audio.py")
 NATIVE = ("check.c", "native/season.c", "native/test_verde.c", "countries/routes_test.c",
           "calendar/test_calendar.c", "calendar/test_group_fixture.c", "persistence/test_store.c",
-          "career/test_records.c", "calendar/test_grid_capacity.c")
+          "career/test_records.c", "calendar/test_grid_capacity.c", "loading/test_loading.c",
+          "pk32/test_pk32.c")
 
 
 def main():

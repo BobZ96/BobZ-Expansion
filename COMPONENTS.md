@@ -48,7 +48,7 @@ The [six native modules](https://github.com/BobZ96/Realistic-Master-League-Marke
 | anthem_jacket | No verified source or redistribution grant. | Identify the author and obtain permission before reuse. | C H, withheld |
 | [FL26Perf](performance/README.md) | BobZ96. Native template and three Lua loaders. | Verify Sider startup and measure each optimization independently. | B H |
 | [LoadingFix](loading/README.md) | BobZ96. Four portable routines and a runtime wait change in FL26Perf. | Avoid overlapping Studio cache providers. | A M |
-| [FL26PK32Fix](pk32/README.md) | BobZ96 and Pedro Mendes. Duplicate ID lookup. | Determine the active provider and check extended rosters in a disposable career. | A H |
+| [FL26PK32Fix](pk32/README.md) | BobZ96 and Pedro Mendes. Duplicate ID lookup and a private 0.5.0 provider build tested on synthetic arrays. | Determine the active provider and check extended rosters in a disposable career. | A H |
 | [Menu audio](utilities/audio/README.md) | BobZ96. UTF tables and playlist builder. | Supply authorized local templates and validate startup separately. | B M |
 
 ## Scripts, tools and test coverage

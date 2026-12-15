@@ -66,3 +66,5 @@ The Studio pack carries separate FL27 variants of regs600, slots250 and hdr255. 
 In a disposable copy, keep luajit.ext.enabled = 1 and use one entry such as `lua.module = "fl26joindll.lua"` per loader. Place the private DLLs alongside their loaders, including fl26brasil.dll from the separate host folder. Keep the world name identical across the configuration bridge, LiveCPK root and fl26world.txt. Never load both fl26caps_fast and the generated capacity loader. Keep the raw build directories intact for [pair verification](../host/NATIVE.md).
 
 This order describes dependencies from the reference profile. The direct capacity loader replaces a private cached variant. The published subset has passed offline tests only. Check startup logs for missing modules, signature failures and duplicate providers before attempting a disposable career. Verify club registration, menu names and one fixture before adding optional modules.
+
+Before changing the Studio revision, [compare all eight patch inputs](COMPATIBILITY.md).

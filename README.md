@@ -18,7 +18,7 @@
 
 </div>
 
-[Component matrix and validation](COMPONENTS.md)
+[Component matrix and validation](COMPONENTS.md) · [Studio 0.5.0 compatibility](runtime/COMPATIBILITY.md) · [Season replay](calendar/REPLAY.md)
 
 ## From state leagues to the continental stage
 
@@ -103,7 +103,7 @@ For a code issue, include a synthetic reproduction in the [contribution guide](C
 | [BobZ96](https://github.com/BobZ96) | Architecture and integration |
 | [Matozanato](https://github.com/Matozanato) · FL Mod Studio | Editor, world builder and runtime |
 | [Nissin / nissindiaz](https://github.com/nissindiaz) | Single-regulation cups, Série C/D, brackets and phase panels |
-| [Pedro Mendes](https://github.com/Pmendes38) | Contributions and project support |
+| [Pedro Mendes](https://github.com/Pmendes38) | Contributions and project support · [FL26PK32Fix](pk32/README.md) |
 | juce · nesa24 | Sider 7 |
 | Crow / KonEllin | Fast-forward research |
 | SmokePatch | Football Life |
