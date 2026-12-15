@@ -14,6 +14,8 @@
 
 [Compilar seis módulos](runtime/README.md) · [Calendario](calendar/README.md) · [Guardado de la copa](persistence/README.md)
 
+[Ligas estatales y Copa Verde](native/BRAZIL.md) · [Integración del motor](native/HOST.md) · [Cambio de temporada](calendar/SEASON.md)
+
 </div>
 
 ## De las ligas estatales a las copas continentales

@@ -117,3 +117,8 @@
 !/loader/build_loader.py
 !/loader/README.md
 !/loader/test_loader.lua
+!/native/BRAZIL.md
+!/native/HOST.md
+!/native/verde.h
+!/native/test_verde.c
+!/calendar/SEASON.md

@@ -14,6 +14,8 @@
 
 [Build six modules](runtime/README.md) · [Calendar](calendar/README.md) · [Cup saves](persistence/README.md)
 
+[State leagues and Copa Verde](native/BRAZIL.md) · [Host internals](native/HOST.md) · [Season rollover](calendar/SEASON.md)
+
 </div>
 
 ## From state leagues to the continental stage

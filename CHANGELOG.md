@@ -1,5 +1,7 @@
 # Changelog
 
+Added the parameterized Copa Verde draw, state and regional formats, host walkthrough and season recovery guide.
+
 ## Native source release
 
 - Extracted field selection, qualification, grids, draws, movement and continental routing from the development sources.
