@@ -82,6 +82,17 @@ A promotion can change what a club can afford. The [market project](https://gith
 
 For the **MegaPack CONMEBOL**, open [Discord](https://discord.gg/StQqtk3G3M) and find the latest announcement for Football Life 2027. Check the required base, all parts of the package and the order of any updates before installing. GitHub's Download ZIP contains developer sources only.
 
+Choose one of the first three editions. Save data is optional in each. Check the current Discord announcement for availability and matching versions.
+
+| Package | When to choose it |
+|---|---|
+| **01 · All-in-One** | Standalone Football Life 2027 with all included mods, faces and stadiums. |
+| **02 · Essential Pack** | For a compatible Football Life 2027 installation. Includes the database, essential modules, logos, crests and kits. |
+| **03 · All-in-One Lite** | Standalone edition without the additional faces and stadiums. |
+| **04 · Face Pack** | Optional faces for edition 03. Install Lite first. |
+| **05 · Stadium Pack** | Optional stadiums for edition 03. Install Lite first. |
+| **06 · SAVE EDIT** | EDIT and its .fl26x companion only. Requires the matching MegaPack database. Back up existing edits first. |
+
 For a code issue, include a synthetic reproduction in the [contribution guide](CONTRIBUTING.md).
 
 ## Credits and terms

@@ -82,6 +82,17 @@ Quando um clube sobe de divisão, quanto pode gastar? O [projeto de mercado](htt
 
 Para baixar o **MegaPack CONMEBOL**, procure no [Discord](https://discord.gg/StQqtk3G3M) o anúncio mais recente para Football Life 2027. Confira a versão-base, as partes do pacote e a ordem das atualizações. A opção Download ZIP do GitHub contém apenas os fontes para desenvolvimento.
 
+Escolha uma das três primeiras edições. O SAVE é opcional nas três. Confira a disponibilidade e as versões compatíveis no anúncio atual do Discord.
+
+| Pacote | Quando escolher |
+|---|---|
+| **01 · All-in-One** | Instalação independente do Football Life 2027 com todos os mods incluídos, faces e estádios. |
+| **02 · Essential Pack** | Para quem já tem uma instalação compatível do Football Life 2027. Inclui a base de dados, módulos essenciais, logos, escudos e uniformes. |
+| **03 · All-in-One Lite** | Instalação independente sem as faces e os estádios adicionais. |
+| **04 · Face Pack** | Faces opcionais para a edição 03. Instale a Lite primeiro. |
+| **05 · Stadium Pack** | Estádios opcionais para a edição 03. Instale a Lite primeiro. |
+| **06 · SAVE EDIT** | Apenas o EDIT e o arquivo .fl26x correspondente. Exige a base compatível do MegaPack. Faça uma cópia das suas edições antes de instalar. |
+
 Para suporte ao jogador, use o Discord. Para comunicar um problema no código, inclua um exemplo fictício conforme o [guia de contribuição](CONTRIBUTING.md).
 
 ## Créditos e condições

@@ -82,6 +82,17 @@ El ejemplo brasileño combina clasificatorios estatales, una Copa do Brasil con 
 
 Para descargar el **MegaPack CONMEBOL**, busca en [Discord](https://discord.gg/StQqtk3G3M) el último anuncio para Football Life 2027. Comprueba la versión base, todas las partes del paquete y el orden de las actualizaciones. Download ZIP en GitHub solo contiene el código para desarrolladores.
 
+Elige una de las tres primeras ediciones. El SAVE es opcional en las tres. Consulta la disponibilidad y las versiones compatibles en el anuncio actual de Discord.
+
+| Paquete | Cuándo elegirlo |
+|---|---|
+| **01 · All-in-One** | Instalación independiente de Football Life 2027 con todos los mods incluidos, rostros y estadios. |
+| **02 · Essential Pack** | Para quienes ya tienen una instalación compatible de Football Life 2027. Incluye la base de datos, módulos esenciales, logotipos, escudos y uniformes. |
+| **03 · All-in-One Lite** | Instalación independiente sin los rostros ni los estadios adicionales. |
+| **04 · Face Pack** | Rostros opcionales para la edición 03. Instala Lite primero. |
+| **05 · Stadium Pack** | Estadios opcionales para la edición 03. Instala Lite primero. |
+| **06 · SAVE EDIT** | Solo el EDIT y su archivo .fl26x. Requiere la base de datos compatible del MegaPack. Haz una copia de tus ediciones antes de instalar. |
+
 Para recibir ayuda como jugador, usa Discord. Para informar de un problema de código, incluye un ejemplo ficticio según la [guía de contribución](CONTRIBUTING.md).
 
 ## Créditos y condiciones
