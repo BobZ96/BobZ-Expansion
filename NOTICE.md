@@ -13,3 +13,5 @@ The release includes BobZ rules extracted from fl26brasil, fl26join and the cont
 The runtime additions derive from Matozanato and the FL Mod Studio contributors. BobZ96 adapted the match allocator and ported upstream POST_FNS (ed095ed) to the 0.4.1b binary layout, adjusted the Swiss grid and extended the selectors, registration, player generation, competition loader, calendar and cup persistence. Nissin contributed foundational Brazilian competition work. The six Lua deltas target 1da8ac5a5afe6b4e8514bfa8ef13d61715163bb3. Original binaries and private world data must be supplied separately.
 
 BobZ96 contributed the append-only database checks and the offline international club tournament simulator. The reader in capacity/formato.py is adapted from Matozanato’s MIT-licensed pesdb and fl26world at 6501935. The public tests use synthetic inputs.
+
+The BobZ96 comparison and scoreboard utilities contain source only. The AFP text property interpretation credits szneto, EvoWeb discussion 107580. No third-party asset library or database is distributed.

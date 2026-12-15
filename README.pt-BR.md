@@ -38,6 +38,7 @@ O mundo completo reúne **7.494 clubes**. O BobZ MegaPack CONMEBOL inclui **2.59
 | Executar as regras em C | [Motor](native/README.md) | Compile season.c e acompanhe como 27 listas estaduais alimentam a Série D de 96 clubes. |
 | Comparar formatos nacionais | [CONMEBOL](countries/README.md) | Acompanhe a classificação e a renovação de participantes nos dez países. |
 | Ampliar a capacidade | [IDs](capacity/README.md) · [Motor](ENGINE.md) | Confira limites de identificadores, perfis de crescimento, registros e carreiras. |
+| Comparar bases e examinar arquivos de placar | [Ferramentas locais](utilities/README.md) | Revisar identificações ambíguas e testar a conversão de texturas com dados fictícios. |
 | Explorar transferências | [Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market) | Estude os modelos experimentais de orçamento, avaliação e contratações. |
 
 ## Do FL Mod Studio ao BobZ Expansion

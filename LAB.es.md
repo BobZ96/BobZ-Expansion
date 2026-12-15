@@ -29,3 +29,5 @@ Abre Developer PowerShell x64 de Visual Studio 2022 con las herramientas de comp
 6. [Compilar los módulos y entender la integración](runtime/README.md) → [native/HOST.md](native/HOST.md)
 
 Los ejemplos verifican la clasificación, el calendario y la recuperación fuera del juego. La integración depende del módulo principal específico del juego. No instales la DLL de prueba como módulo de Football Life.
+
+[Pruebas adicionales del comparador de bases y de las herramientas de marcadores](utilities/README.md)

@@ -29,3 +29,5 @@ Open an x64 Visual Studio 2022 Developer PowerShell with the C++ build tools. Ru
 6. [Rebuild the modules and inspect the host](runtime/README.md) → [native/HOST.md](native/HOST.md)
 
 The examples demonstrate selection, scheduling and recovery offline. The game-specific host remains a separate dependency. Do not install the test DLL as a game module.
+
+[Additional checks for database comparisons and scoreboard tools](utilities/README.md)

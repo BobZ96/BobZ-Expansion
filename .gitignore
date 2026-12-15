@@ -134,3 +134,9 @@
 !/LAB.md
 !/LAB.pt-BR.md
 !/LAB.es.md
+
+!/utilities/
+!/utilities/README.md
+!/utilities/matching.py
+!/utilities/test_matching.py
+!/utilities/placar.py
