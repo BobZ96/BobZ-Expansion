@@ -13,3 +13,9 @@ A draw may fill existing fixtures without adding a booking. Keep one zero-initia
 From this directory run `cl /nologo /std:c11 /utf-8 test_group_fixture.c` and then `.\test_group_fixture.exe`. The synthetic calendar checks draw changes, match spacing and placement conflicts. The host supplies the real window predicate.
 
 [Audit an exported fixture list](AUDIT.md)
+
+## How many fixture plans fit?
+
+The [registry test](test_grid_capacity.c) uses the current [host grid](../host/src/brasil_grid.h) and substitutes local cells for game storage. Run it with `python -B verify_offline.py` from an x64 developer shell. A historical 96-plan test would stop too early on this revision.
+
+Split fourteen synthetic clubs into two groups of seven. Each group plays three matches per round with one bye. Reverse home and away after seven rounds. Expect 14 rounds of six matches, 84 matches total and no cross-group pairing. Register this plan with 512 different keys. A new key must fail at capacity while a repeat of an existing key must still succeed. This checks the registry and cell writer. The deferred-scheduling callback is stubbed and no real match dates are assigned.

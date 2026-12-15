@@ -12,3 +12,5 @@ From this directory run `python -B test_mundial.py` with Python 3.10 or later. T
 6. Store resolve_match outputs as (winner, loser) under match numbers 73 through 104. Tied knockout scores require a decisive penalty score. Use next_match from 89 onward. Match 103 uses both semifinal losers and 104 both winners.
 
 The tests reject swapped playoff paths, absent routes, duplicates and ineligible entrants. They cover 72 group matches and 32 knockout decisions. They do not establish native call-ups, menu integration, career persistence or compliance with real federation rules.
+
+[Qualifiers, Nations Leagues and regional tournaments](ROUTES.md)

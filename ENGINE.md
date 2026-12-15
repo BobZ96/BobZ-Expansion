@@ -43,3 +43,17 @@ The version is supplied by the caller. Use only with a fresh profile from the na
 Run [the synthetic test](career/test_records.c) through `python -B verify_offline.py` in a Windows x64 developer shell. The test includes the production decision and substitutes a counter for the original allocator. An owner override must reuse the first record. Corrupting that row must force a fresh allocation. Mode 8 is simply a bypass probe.
 
 In one historical sample without sharing, 7,518 distinct clubs occupied 11,944 records and 184,608 distinct player keys produced 281,895 instances. These figures describe a development snapshot separate from the published pack totals. For Become a Legend the estimated range of 279,000 to 301,000 instances crosses the trial ceiling of 300,017. Overflow remains a hypothesis. A camera guard does not change this allocation policy. Before claiming a fix, compare counts at career creation, after a regional registration and after reload. Check whether a single club has divergent squads across its competitions.
+
+## Choose the matching regulation decoder
+
+The introductory [31-pair decoder](regulamentos.h) covers only the zero-parent extension. The [host decoder](host/src/regulamentos.h) adds two windows. Check every consumer before allocating an extended key. The portable table writer and the host have different responsibilities.
+
+| Encoding | Independent league keys | Corresponding cup keys | Pairs |
+|---|---|---|---:|
+| Zero parent | 1024 through 62464 in steps of 2048 | league key + 1024 | 31 |
+| First window | 62976 through 63103 | 64000 through 64127 | 128 |
+| Second window | 63232 through 63359 | 64256 through 64383 | 128 |
+
+The host maps 1,024 base positions including zero and 574 additional keys to 1,598 distinct slots. The [capacity test](calendar/test_grid_capacity.c) walks all 65,536 inputs and checks slot uniqueness, pair membership, reuse and rejection of the sentinel. This does not establish that every slot is selectable or that every conventional phase key is available. In particular, 62976 also looks like phase 61 of parent 512 to an older decoder. Never assign both meanings in one world.
+
+From the repository root run `python -B capacity/inventory.py ../Aurora` on a private export with fl26world.txt and common/etc/pesdb. The [inventory](capacity/inventory.py) uses host interpretation. It hashes the inputs, links regulations to competitions, checks parent ownership and counts entries. In the private JSON output, cids_lacunas_fisicas lists gaps in the 12-bit namespace and rids_principais_livres lists free conventional parents. A gap alone does not establish menu, schedule or save compatibility. Keep the report private because it includes competition codes.

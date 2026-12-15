@@ -9,10 +9,11 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parent
 PYTHON = ("test_tools.py", "capacity/test_audit.py", "countries/test_clubes.py",
           "runtime/test_swiss.py", "calendar/test_audit_calendar.py", "national/test_mundial.py",
+          "national/test_routes.py",
           "capacity/test_assemble.py")
 NATIVE = ("check.c", "native/season.c", "native/test_verde.c", "countries/routes_test.c",
           "calendar/test_calendar.c", "calendar/test_group_fixture.c", "persistence/test_store.c",
-          "career/test_records.c")
+          "career/test_records.c", "calendar/test_grid_capacity.c")
 
 
 def main():

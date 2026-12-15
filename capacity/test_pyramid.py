@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path.cwd() / "tools"))
 import mkleague as m
 import pesdb
 from formato import read_world
+from inventory import diagnostico, independent
 from records import index, u32
 
 
@@ -33,7 +34,10 @@ def run(root):
         regulations[start+13] = (i + 1) * 16
         regulations[start+17] = 32
     base.mkdir()
-    m.write_tables(base, competitions, regulations, bytearray(m.ENT))
+    seed = bytearray(m.ENT)
+    seed[:4] = (99001).to_bytes(4, "little")
+    seed[8] = seed[9] = 1
+    m.write_tables(base, competitions, regulations, seed)
     db = base / "common/etc/pesdb"
     teams = list(range(99001, 99017))
     rows = b"".join(bytes(8) + key.to_bytes(4, "little") + bytes(1520) for key in teams)
@@ -48,6 +52,9 @@ def run(root):
             require(result.returncode == 0, repr(result.stderr))
 
     export(output)
+    report = diagnostico(output)
+    require(report["cids"][1203]["inscricoes"] == 16, "Wrong inventory")
+    require(sum(independent(key) for key in range(65536)) == 574, "Wrong key count")
     recipe = output / "fl26world.txt"
     original = recipe.read_bytes()
     name, leagues, _ = read_world(recipe)

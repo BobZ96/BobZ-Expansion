@@ -399,3 +399,10 @@
 !/national/mundial.py
 !/national/test_mundial.py
 !/national/README.md
+!/calendar/test_grid_capacity.c
+!/national/nations.py
+!/national/regionais.py
+!/national/eliminatorias.py
+!/national/test_routes.py
+!/national/ROUTES.md
+!/capacity/inventory.py
