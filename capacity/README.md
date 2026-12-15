@@ -11,7 +11,7 @@ The upstream checkout supplies the rest of the generator. Use Git, Windows x64, 
 Start beside a clone named BobZ-Expansion. Run in PowerShell.
 
 ~~~powershell
-git -c core.autocrlf=false clone https://github.com/Matozanato/FootballLife-new-leagues.git studio
+git -c core.autocrlf=false clone --config core.longpaths=true https://github.com/Matozanato/FootballLife-new-leagues.git studio
 Set-Location studio
 git config core.autocrlf false
 git switch --detach 1da8ac5a5afe6b4e8514bfa8ef13d61715163bb3
@@ -20,6 +20,11 @@ git apply --check --unidiff-zero ../BobZ-Expansion/capacity/capacity.patch
 if ($LASTEXITCODE) { throw 'Wrong source revision or changed files' }
 git apply --unidiff-zero ../BobZ-Expansion/capacity/capacity.patch
 Copy-Item ../BobZ-Expansion/capacity/growthprof.py tools/
+~~~
+
+For the [synthetic world exercise](../WORLD.md) stop here. Run the remaining steps only for executable capacity checks. On Windows a long checkout path can otherwise omit generated files. The clone option above enables long paths only in this repository.
+
+~~~powershell
 python -m venv ../builder
 & ../builder/Scripts/Activate.ps1
 python -m pip install capstone keystone-engine unicorn

@@ -33,3 +33,5 @@ Los ejemplos verifican la clasificación, el calendario y la recuperación fuera
 [Pruebas adicionales del comparador de bases y de las herramientas de marcadores](utilities/README.md)
 
 [Enviar el calendario JSON al motor en C y comprobar los partidos](host/README.md)
+
+[Crea y vuelve a leer dos divisiones y una copa con las herramientas de Studio](WORLD.md) · [test_pyramid.py](capacity/test_pyramid.py)

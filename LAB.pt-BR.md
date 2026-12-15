@@ -33,3 +33,5 @@ Os exemplos validam classificação, agendamento e recuperação fora do jogo. A
 [Testes adicionais do comparador de bases e das ferramentas de placar](utilities/README.md)
 
 [Enviar o calendário JSON ao motor em C e conferir as partidas](host/README.md)
+
+[Crie e releia duas divisões e uma copa com as ferramentas do Studio](WORLD.md) · [test_pyramid.py](capacity/test_pyramid.py)

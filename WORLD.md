@@ -4,6 +4,16 @@
 
 The working example uses the actual FL Mod Studio writer and the BobZ table reader, duplicate checks and paired regulation allocator. The small driver [pyramid.py](capacity/pyramid.py) demonstrates how to connect them. It writes new competition tables. It does not invent player records or turn a missing national association into a licensed country.
 
+## Try the actual writer without game files
+
+Follow [the checkout steps](capacity/README.md) through copying growthprof.py. Stay in the patched Studio directory. Use Python 3.10+ and a sibling checkout named BobZ-Expansion.
+
+~~~powershell
+python -B ../BobZ-Expansion/capacity/test_pyramid.py
+~~~
+
+The test creates two fictional prototypes and sixteen blank team records in a temporary folder, invokes [the same writer](capacity/pyramid.py) and reopens its packed output. Expect five competition rows, five regulations and 33 entries including one input placeholder. The two divisions must exchange three clubs and the cup must reference all sixteen participants once. The example intentionally omits Country.bin. The example sets country 411 in the recipe. It does not create a playable association or simulate a season. The test also rejects a repeated export, missing participants, an occupied CID and an occupied RID before writing any tables.
+
 ## 1. Choose the country and reserve keys
 
 Start with the [pinned checkout](capacity/README.md). Work on an isolated base export from Mod Studio. Keep Country.bin, Team.bin, Competition.bin, CompetitionRegulation.bin and CompetitionEntry.bin together. The three competition tables must be WESYS packed for mkleague.load. Use the same definitions throughout the world.

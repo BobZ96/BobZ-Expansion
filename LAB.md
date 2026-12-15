@@ -33,3 +33,5 @@ The examples demonstrate selection, scheduling and recovery offline. The game-sp
 [Additional checks for database comparisons and scoreboard tools](utilities/README.md)
 
 [Send the JSON schedule through the competition host](host/README.md)
+
+[Write and reopen two divisions and a cup with the Studio tools](WORLD.md) · [test_pyramid.py](capacity/test_pyramid.py)

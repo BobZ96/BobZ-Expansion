@@ -19,6 +19,11 @@ if len(set(upper + lower)) != 16:
     raise SystemExit("Overlapping divisions")
 if not set(upper + lower) <= index(base / "Team.bin", "Team").keys():
     raise SystemExit("Unknown participant")
+for table, reserved in (("Competition", {1201, 1202, 1203}),
+                        ("CompetitionRegulation", {801, 802, 803})):
+    occupied = reserved.intersection(index(base / (table + ".bin"), table))
+    if occupied:
+        raise SystemExit("Occupied " + table + " keys: " + str(sorted(occupied)))
 m.CID_WIDE = True
 comp, regs, ents = (m.load(base, n + ".bin") for n in
                     ("Competition", "CompetitionRegulation", "CompetitionEntry"))

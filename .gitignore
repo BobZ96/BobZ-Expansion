@@ -385,3 +385,4 @@
 
 !/COMPONENTS.md
 !/audit_index.py
+!/capacity/test_pyramid.py
