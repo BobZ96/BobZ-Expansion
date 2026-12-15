@@ -1,5 +1,7 @@
 # Build the BobZ capacity changes
 
+For Studio 0.5.0 follow the [separate source port](../studio050/README.md). The commands below retain the earlier baseline.
+
 [Validate ten database tables and an expansion export](AUDIT.md)
 
 [Build a pyramid](../WORLD.md) · [Engine notes](../ENGINE.md) · [National examples](../countries/README.md)

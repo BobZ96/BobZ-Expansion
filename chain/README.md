@@ -1,5 +1,7 @@
 # Keep promotion and relegation consistent across split tables
 
+For Studio 0.5.0 follow the [separate source port](../studio050/README.md). The commands below retain the earlier baseline.
+
 Powered by FL ModStudio. Copyright (c) 2026 Matozanato and the FL Mod Studio team. BobZ96 adapted the standings reader, split rollover and ownership of division exchanges and added the Chilean playoff adapter. Preserve [the license](../LICENSE), [MIT notices](../LICENSE-MIT) and [attribution](../NOTICE.md). Distribute the modified Studio free of charge.
 
 ## Build and run offline

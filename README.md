@@ -18,7 +18,7 @@
 
 </div>
 
-[Component matrix and validation](COMPONENTS.md) · [Studio 0.5.0 compatibility](runtime/COMPATIBILITY.md) · [Season replay](calendar/REPLAY.md)
+[Component matrix and validation](COMPONENTS.md) · [Studio 0.5.0 source port](studio050/README.md) · [Studio 0.5.0 compatibility](runtime/COMPATIBILITY.md) · [Season replay](calendar/REPLAY.md)
 
 ## From state leagues to the continental stage
 

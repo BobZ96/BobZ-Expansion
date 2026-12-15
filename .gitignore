@@ -439,3 +439,16 @@
 !/runtime/COMPATIBILITY.md
 !/pk32/test_integrated.c
 !/pk32/integrate.py
+!/studio050/
+!/studio050/capacity.patch
+!/studio050/chain.patch
+!/studio050/check_lua.py
+!/studio050/fl26clubs.patch
+!/studio050/fl26comptab.patch
+!/studio050/fl26confgroups.patch
+!/studio050/fl26regen.patch
+!/studio050/fl26swiss.patch
+!/studio050/prepare.py
+!/studio050/probe_cids.py
+!/studio050/README.md
+!/studio050/test_playoff.c

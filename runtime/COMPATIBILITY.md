@@ -1,4 +1,10 @@
-# Which patches can move to Studio 0.5.0?
+# Studio 0.5.0 compatibility
+
+**[All eight patches now have an offline-tested path for 0.5.0](../studio050/README.md).** Run python -B runtime/compare.py ../studio --studio050 for the reviewed set. Each input matches the pinned candidate and all eight checks pass. For a future revision add its commit after the clone path.
+
+## Baseline before the port
+
+The table below describes the earlier patch files applied directly to 0.5.0. It explains why a separate set was necessary.
 
 Matozanato's [Studio 0.5.0](https://github.com/Matozanato/FootballLife-new-leagues/tree/c0b8844463ea6c64b86bb08c20e335d2a6db030b) changes seven of the eight input sets used here. Keep the [runtime builder](README.md), [capacity generator](../capacity/README.md) and [promotion chain](../chain/README.md) on their documented revisions. A newer checkout can still supply those Git objects.
 

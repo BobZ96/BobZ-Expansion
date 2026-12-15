@@ -1,5 +1,7 @@
 # Rebuild six runtime modules
 
+For Studio 0.5.0 follow the [separate source port](../studio050/README.md). The commands below retain the earlier baseline.
+
 [Compile the source edition offline](../host/README.md) · [Export reference](../host/EXPORTS.md)
 
 [Verify the Conference League draw without any game files](SWISS.md)

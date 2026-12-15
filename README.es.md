@@ -18,7 +18,7 @@
 
 </div>
 
-[Matriz de componentes y validación](COMPONENTS.md) · [Compatibilidad con Studio 0.5.0](runtime/COMPATIBILITY.md) · [Revisión de la temporada](calendar/REPLAY.md)
+[Matriz de componentes y validación](COMPONENTS.md) · [Adaptación para Studio 0.5.0](studio050/README.md) · [Compatibilidad con Studio 0.5.0](runtime/COMPATIBILITY.md) · [Revisión de la temporada](calendar/REPLAY.md)
 
 ## De las ligas estatales a las copas continentales
 

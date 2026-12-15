@@ -14,6 +14,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("studio", type=Path)
     parser.add_argument("revision", nargs="?", default=TARGET)
+    parser.add_argument("--studio050", action="store_true",
+                        help="Check the reviewed 0.5.0 patch set instead of the legacy set")
     args = parser.parse_args()
 
     def git(*cmd):
@@ -24,9 +26,11 @@ def main():
     print("Candidate", commit)
     patches = sorted((ROOT / "runtime").glob("*.patch"))
     patches += [ROOT / "capacity/capacity.patch", ROOT / "chain/chain.patch"]
+    if args.studio050:
+        patches = [p if p.stem == "fl26match" else ROOT/"studio050"/p.name for p in patches]
     for patch in patches:
         chain = patch.stem == "chain"
-        base = CHAIN if chain else BASE
+        base = TARGET if args.studio050 else (CHAIN if chain else BASE)
         paths = [line[6:] for line in patch.read_text(encoding="utf8").splitlines()
                  if line.startswith("--- a/")]
         if not paths or any(Path(p).is_absolute() or ".." in Path(p).parts for p in paths):

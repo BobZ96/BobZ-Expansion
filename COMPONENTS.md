@@ -4,6 +4,8 @@
 
 Powered by FL ModStudio. Matozanato's Studio supplies the editor, world builder and original runtime. The reference used Studio 0.4.1b. This branch keeps the fork relationship and publishes selected extensions separately. A change in 0.5.0 may already own the same operation. Do not layer both implementations or assume that a compatible filename guarantees the same interface.
 
+[Studio 0.5.0](studio050/README.md) has a separate eight-patch offline build. The binary comparisons below refer to the earlier reference stack.
+
 ## Reading the evidence
 
 A means independently reusable source or instructions. B means the public edition substitutes synthetic inputs or reads verified local files. C means the integration still depends on a specific world or requires native validation. A C entry can already have public source. H, M and L indicate high, medium and low complexity of the remaining work. Each linked guide describes the available build or test. None of these results certifies a playable career.

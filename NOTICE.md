@@ -1,5 +1,7 @@
 # Changes and attribution
 
+BobZ96 adapted the generator, Lua integrations and promotion chain for [Studio 0.5.0](studio050/README.md). Matozanato and the original contributors retain credit for the base, including its youth system, regional routing, batch writer, group handling and playoff logic.
+
 BobZ96 developed FL26Perf, LoadingFix, cri_utf.py and trilha_fl27.py. BobZ96 and Pedro Mendes jointly developed FL26PK32Fix. The comparison harness requires a separate Studio checkout. ML_FastForward and anthem_jacket are external and excluded.
 
 Powered by FL ModStudio

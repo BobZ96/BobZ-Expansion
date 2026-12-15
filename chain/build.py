@@ -9,7 +9,12 @@ here = Path(__file__).resolve().parent
 p = argparse.ArgumentParser(description=__doc__)
 for name in ('studio', 'zig', 'output'):
     p.add_argument(name, type=lambda x: Path(x).resolve())
+p.add_argument("--studio050", action="store_true")
 args = p.parse_args()
+patch = here/"chain.patch"
+if args.studio050:
+    PIN = "c0b8844463ea6c64b86bb08c20e335d2a6db030b"
+    patch = here.parent/"studio050/chain.patch"
 out = args.output
 if out.is_relative_to(here.parent) or out.is_relative_to(args.studio):
     p.error('Choose a fresh output directory outside the source trees')
@@ -28,7 +33,7 @@ for name in ('fl26chain.c', 'fl26layout.h'):
 for name in ('ascenso_chain.h', 'ascenso_chain_movimentos.h', 'test_chain.c'):
     (out/name).write_bytes((here/name).read_bytes())
 run('git', 'init', '--quiet')
-run('git', '-c', 'core.autocrlf=false', 'apply', '--unidiff-zero', here/'chain.patch')
+run('git', '-c', 'core.autocrlf=false', 'apply', '--unidiff-zero', patch)
 zig = [args.zig, 'cc', '-target', 'x86_64-windows-gnu']
 run(*zig, '-shared', '-O2', '-s', '-o', 'fl26chain.dll', 'fl26chain.c', '-lkernel32')
 print('SHA256', hashlib.sha256((out/'fl26chain.dll').read_bytes()).hexdigest(), flush=True)
@@ -41,3 +46,13 @@ d = src.index('\n}', c) + 2
 (out/'test_rules.h').write_text(src[a:b] + '\n' + moves.split('static void ch_chain_apply')[0] + src[c:d], encoding='utf8')
 run(*zig, '-O1', 'test_chain.c', '-o', 'test_chain.exe')
 run(out/'test_chain.exe')
+
+if args.studio050:
+    first = src.index('#define MAX_LPOFF')
+    last = src.index('\n', src.index('static lpoff_t g_lpoff', first))
+    start = src.index('static int same_id(', last)
+    end = src.index('\n}', src.index('static int lpoff_apply(', start)) + 2
+    (out/'playoff.h').write_text(src[first:last] + '\n' + src[start:end], encoding='utf8')
+    (out/'test_playoff.c').write_bytes((here.parent/'studio050/test_playoff.c').read_bytes())
+    run(*zig, '-O1', 'test_playoff.c', '-o', 'test_playoff.exe')
+    run(out/'test_playoff.exe')

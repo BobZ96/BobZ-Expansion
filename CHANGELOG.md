@@ -1,5 +1,7 @@
 # Changelog
 
+Added the [Studio 0.5.0 source port](studio050/README.md), including the two previously rejected patches, five reviewed adaptations and the unchanged match delta. The original build remains available.
+
 Added the [Studio compatibility comparison](runtime/COMPATIBILITY.md), [integrated PK32 lookup](pk32/README.md) and [season replay](calendar/REPLAY.md).
 
 Added [FL26Perf](performance/README.md), [LoadingFix](loading/README.md), [PK32Fix](pk32/README.md) and [menu audio tools](utilities/audio/README.md). The 0.5.0 planner also excludes the fast capacity loader.
