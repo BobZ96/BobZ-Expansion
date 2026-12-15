@@ -37,3 +37,19 @@ A separate example for modules/fl26trofeus.txt follows.
 ~~~
 
 Use unique RIDs from 1 through 65534. Token 217 suppresses the ceremony. Tokens 0 through 216 select a route. A cup skips the first leg and forwards the second or a single final. Create modules/fl26trofeus.off to disable routing. No trophy assets or cinematic packages are included. Visual results remain unverified.
+
+## Prevent duplicate registrations during a career move
+
+BobZ96's [roster guard](fl27_roster_keys.s.in) compares the upper 32 bits of the incoming key with the active entries of the destination. This matters when the same player has two different low words. A collision on the low word alone must still allow a different player through. The check is limited to the career caller. It does not change the transfer decision, database or an existing save.
+
+Run these commands from the repository root. The first test needs only Python, Unicorn and Zig 0.15.2. The second uses a detached FL27 reference executable to reconstruct five private signature fields for the [Lua module](fl27_roster_keys.lua.in).
+
+~~~powershell
+python -m pip install unicorn==2.1.4 pefile==2024.8.26
+python -B career/test_roster.py ../zig/zig.exe
+python -B career/roster.py ../reference/FL_2027.exe ../zig/zig.exe ../private-roster
+~~~
+
+The [test](test_roster.py) emulates the actual assembled routine. It checks exact and alternate keys, a different player, another caller, an empty field, two sentinel cases and a near-full field. Three attempts must take the duplicate path. A duplicate leaves the team buffer unchanged. A permitted append must alter only the target key and recover the original length word. The caller still owns the remaining bookkeeping.
+
+The builder verifies both the assembled code and the resulting Lua against the reference. Keep the output private. For a future isolated Sider session load fl27_roster_keys.lua after fl26match.lua. The Lua initializer checks the target revision and recognizes an existing installation by its marker. A mismatch leaves the guard inactive. A successful offline test cannot prove that the game settled the transfer, updated the shirt number or preserved the move after reload.

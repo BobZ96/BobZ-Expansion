@@ -21,3 +21,5 @@ The offline host is derived from the Matozanato FL Mod Studio Swiss engine with 
 The optional private build binds the host to locally supplied inputs. Its field manifest stores offsets, lengths and digests. The replacement routines implement the result strip, slot and table checks, squad guards, panel widths, transfer window and tournament access changes. No original game binary or generated source is distributed.
 
 BobZ96 adapted the Studio chain and guards by Matozanato and added career selectors, ceremony routing, display year and body part resolution. See [chain](chain/README.md), [career](career/README.md), [year](year/README.md) and [body](body/README.md). Powered by FL ModStudio.
+
+BobZ96 contributed the career roster duplicate check and its Lua integration. The public builder reconstructs version checks from a verified local input. No player records or generated module are included.

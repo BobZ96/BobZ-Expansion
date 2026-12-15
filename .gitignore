@@ -406,3 +406,7 @@
 !/national/test_routes.py
 !/national/ROUTES.md
 !/capacity/inventory.py
+!/career/fl27_roster_keys.lua.in
+!/career/fl27_roster_keys.s.in
+!/career/roster.py
+!/career/test_roster.py
