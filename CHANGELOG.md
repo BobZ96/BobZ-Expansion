@@ -1,5 +1,11 @@
 # Changelog
 
-## Developer preview
+## Native source release
 
-Extracted the regulation slot header, added exhaustive key checks, exposed synthetic exchange and schedule vectors and added a single-provider profile planner. This branch omits the inherited application, assets and binary patches. No changes to installed games.
+- Extracted field selection, qualification, grids, draws, movement and continental routing from the development sources.
+- Added the capacity generator patch, PID growth module, world table reader and two-division walkthrough.
+- Published national case studies, build and season checks, and multilingual navigation.
+
+## Earlier developer preview
+
+Regulation slot mapper, exhaustive key checks, JSON vectors and a single-provider module list planner.

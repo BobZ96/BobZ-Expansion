@@ -6,9 +6,9 @@
                   -> fixture validation -> registration -> calendar
                   -> season state -> reload and reconciliation
 
-Only the exchange and fixture inputs have a public adapter. Resolve eligibility and tie breakers first. For a regional qualifier feeding a national cup, freeze the final regional rankings, remove already qualified participants, fill each vacancy once and reject an undersized field. Save the decisions before applying exchanges. A later replay must reproduce the same field even if rankings have changed. These are integration requirements.
+See [native rules](native/README.md), [continental routing](countries/README.md) and [capacity sources](capacity/README.md). Resolve eligibility and tie breakers first. For a regional qualifier feeding a national cup, freeze the final regional rankings, remove already qualified participants, fill each vacancy once and reject an undersized field. Save the decisions before applying exchanges. A later replay must reproduce the same field even if rankings have changed. These are integration requirements.
 
-We chose JSON compiled offline into integer vectors. This keeps parsing and allocation outside the match loop and leaves the native calling convention intact. Generated headers would require a rebuild per edit. Runtime scripting would add a second validation path. Keep native buffers alive until the consumer has finished. Do not infer persistence from a successful registration.
+The optional [JSON adapter](rules/README.md) compiles inputs offline into integer vectors. This keeps parsing and allocation outside the match loop and leaves the native calling convention intact. Generated headers would require a rebuild per edit. Runtime scripting would add a second validation path. Keep native buffers alive until the consumer has finished. Do not infer persistence from a successful registration.
 
 ## Capacity experiments
 

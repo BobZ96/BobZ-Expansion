@@ -1,3 +1,10 @@
 # Contributing
 
-Start from this branch. Include a synthetic failing case, expected behavior, test output and attribution. Run the Python and C checks in README.md. Never attach saves, binary patches, local paths, real rosters or archives to a report. Review every commit before sending a pull request. The maintainer validates an explicit file manifest and content hashes before publication.
+Create a branch from engine. Describe the football rule, an input that fails and the expected outcome. Include source attribution and an independent test using fictitious identifiers.
+
+- Run the [C build](native/README.md) and [qualification examples](countries/README.md) for competition changes.
+- For generator changes follow the [capacity build](capacity/README.md) and report counts and checks without uploading generated patches.
+- For the optional JSON adapter and module planner run python -B test_tools.py at the root.
+- Open [an issue](https://github.com/BobZ96/BobZ-Expansion/issues) with your toolchain, game version and reproduction. Mark offline evidence and game observations separately.
+
+Keep game files, databases, generated game code, player records, saves, private paths and archives out of every commit and attachment. Review the entire branch before submission. Add only individually reviewed source paths to the allowlist.

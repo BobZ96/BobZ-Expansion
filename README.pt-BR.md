@@ -1,0 +1,92 @@
+<div align="center">
+
+**BOBZ96　/　FOOTBALL SIMULATION MODDING**
+
+# BobZ Expansion
+
+**PES 2021 · Football Life · Powered by FL ModStudio**
+
+![Native C](https://img.shields.io/badge/Native-C-166534) ![Football Life](https://img.shields.io/badge/Football_Life-2027-164e63) [![Discord](https://img.shields.io/badge/Discord-FL_Mod_Studio-5865F2)](https://discord.gg/StQqtk3G3M)
+
+[English](README.md) · [Português do Brasil](README.pt-BR.md) · [Español](README.es.md)
+
+**[▶ Jogar o MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Criar suas próprias ligas](WORLD.md)**
+
+</div>
+
+## Das ligas estaduais às copas continentais
+
+Como um campeão estadual pode conquistar uma vaga nacional se já disputará uma divisão superior na próxima temporada? Questões assim orientaram o desenvolvimento do MegaPack CONMEBOL. O BobZ Expansion compartilha as regras e o código dessas decisões para que outros criadores possam construir suas próprias pirâmides.
+
+| Competições | Clubes | Países | Sistemas estaduais brasileiros |
+|---:|---:|---:|---:|
+| **478** | **7.494** | 10 | 27 |
+
+Escopo do MegaPack informado pelo projeto. Este repositório distribui módulos selecionados em código-fonte, guias e exemplos fictícios. Os números descrevem o projeto de origem e não medem a cobertura dos testes em jogo.
+
+**Argentina · Bolívia · Brasil · Chile · Colômbia · Equador · Paraguai · Peru · Uruguai · Venezuela**
+
+## Por onde começar
+
+| Quero | Guia | Primeira tarefa |
+|---|---|---|
+| Criar um país jogável | [Mundo](WORLD.md) | Vincule clubes a uma liga e introduza uma divisão inferior. |
+| Executar as regras em C | [Motor](native/README.md) | Compile season.c e acompanhe como 27 listas estaduais alimentam a Série D de 96 clubes. |
+| Comparar formatos nacionais | [CONMEBOL](countries/README.md) | Acompanhe a classificação e a renovação de participantes nos dez países. |
+| Ampliar a capacidade | [IDs](capacity/README.md) · [Motor](ENGINE.md) | Confira limites de identificadores, perfis de crescimento, registros e carreiras. |
+| Explorar transferências | [Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market) | Estude os modelos experimentais de orçamento, avaliação e contratações. |
+
+## Do FL Mod Studio ao BobZ Expansion
+
+[Matozanato e a equipe do FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues) desenvolveram o editor, o gerador de mundos e a base de execução para adicionar ligas ao Football Life. [BobZ96](https://github.com/BobZ96) começou pela pirâmide brasileira e expandiu o trabalho pela América do Sul. Compartilhamos os mecanismos para que cada comunidade possa escolher seus regulamentos e dados.
+
+### O que ampliamos
+
+| Sistema | Base do FL Mod Studio | Contribuição BobZ |
+|---|---|---|
+| Pirâmide | Editor, receita do mundo e vínculos entre divisões | Sistemas estaduais paralelos com classificação para uma Série D de 96 clubes |
+| Copas | Modelos de regulamento e execução das fases | Copa do Brasil com 128 clubes, filtros regionais e reposição de vagas |
+| Classificação | Listas de acesso das ligas e copas | Participantes iniciais, controle de duplicidade e caminhos alternativos às continentais |
+| Capacidade | A revisão usada aceita 1.024 chaves de competição no modo ampliado | Estrutura para 4.096 chaves, ordenação ampliada e 262.144 perfis de crescimento por ID |
+
+**[Regulamentos](native/README.md#reproduce-the-pyramid) · [Copa nacional](native/README.md#build-the-nine-round-cup) · [Acesso continental](countries/README.md#libertadores-and-sudamericana) · [Virada de temporada](countries/README.md#installation-and-season-acceptance)**
+
+~~~mermaid
+flowchart TD
+ A["Classificação estadual"] --> B["Clubes elegíveis"]
+ B --> C["Série D"]
+ B --> D["Copas regionais"]
+ B --> E["Copa do Brasil"]
+ F["Classificação nacional"] --> G["Vagas continentais"]
+ G --> H["Libertadores"]
+ G --> I["Sudamericana"]
+~~~
+
+O exemplo brasileiro combina seletivas estaduais, Copa do Brasil com 128 clubes e exclusões nas copas regionais. As vagas continentais dependem do país e da temporada. Os módulos C rodam separadamente. Não substitua as DLLs completas do jogo por esses módulos. Consulte cada guia para identificar as integrações pendentes.
+
+## Realistic Master League Market
+
+Quando um clube sobe de divisão, quanto pode gastar? O [projeto de mercado](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/README.pt-BR.md) investiga como folha salarial, reputação e tempo de jogo afetam contratações e renovações. Seis módulos nativos estão disponíveis em código-fonte experimental. O equilíbrio financeiro e os efeitos ao longo das temporadas ainda exigem testes.
+
+## Downloads e suporte
+
+Para baixar o **MegaPack CONMEBOL**, procure no [Discord](https://discord.gg/StQqtk3G3M) o anúncio mais recente para Football Life 2027. Confira a versão-base, as partes do pacote e a ordem das atualizações. A opção Download ZIP do GitHub contém apenas os fontes para desenvolvimento.
+
+Para suporte ao jogador, use o Discord. Para comunicar um problema no código, inclua um exemplo fictício conforme o [guia de contribuição](CONTRIBUTING.md).
+
+## Créditos e condições
+
+| Colaborador | Contribuição e influência |
+| --- | --- |
+| [BobZ96](https://github.com/BobZ96) | Arquitetura e integração |
+| [Matozanato](https://github.com/Matozanato) · FL Mod Studio | Editor, construção de mundos e execução no jogo |
+| [Nissin / nissindiaz](https://github.com/nissindiaz) | Copas de regulamento único, Séries C/D, chaveamento e painéis de fases |
+| [Pedro Mendes](https://github.com/Pmendes38) | Contribuições e apoio ao projeto |
+| juce · nesa24 | Sider 7 |
+| Crow / KonEllin | Pesquisa sobre avanço rápido |
+| SmokePatch | Football Life |
+| GigaPack | FL Mod Studio · GigaPack 1.0 |
+
+Preserve os créditos e a marca. O FL Mod Studio e suas versões modificadas devem permanecer gratuitos. Projeto independente sem vínculo oficial com a KONAMI ou a CONMEBOL.
+
+[FL Mod Studio License](LICENSE) · [MIT](LICENSE-MIT) · [NOTICE](NOTICE.md)
