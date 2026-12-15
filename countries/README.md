@@ -1,5 +1,7 @@
 # Building a national pyramid and feeding two continental cups
 
+[From continental champions to two world tournaments](WORLD_CUPS.md)
+
 These case studies describe BobZ96 development builds for Football Life 2027, including different season profiles. They document decisions in the code, not current federation rules. Check your edition before adopting any quotas. The parent project is FL Mod Studio by Matozanato and contributors. The C/D structure builds on nissindiaz's work in PR 161 and earlier cup research in PR 156. BobZ integrated the state and regional pathways, registration, calendar and rollover. Powered by FL ModStudio.
 
 ## Start with the actual field selector

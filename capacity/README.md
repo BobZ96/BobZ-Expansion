@@ -1,5 +1,7 @@
 # Build the BobZ capacity changes
 
+[Validate ten database tables and an expansion export](AUDIT.md)
+
 [Build a pyramid](../WORLD.md) · [Engine notes](../ENGINE.md) · [National examples](../countries/README.md)
 
 The upstream checkout supplies the rest of the generator. Use Git, Windows x64, Python 3.10+ and an isolated folder. Keep game files and generated patches outside your source repository. The patch uses zero context to avoid copying executable signatures from surrounding lines. Only apply to the exact revision below.

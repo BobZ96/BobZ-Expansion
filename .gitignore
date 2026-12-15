@@ -122,3 +122,15 @@
 !/native/verde.h
 !/native/test_verde.c
 !/calendar/SEASON.md
+!/capacity/AUDIT.md
+!/capacity/audit.py
+!/capacity/test_audit.py
+!/countries/WORLD_CUPS.md
+!/countries/clubes.py
+!/countries/test_clubes.py
+!/runtime/SWISS.md
+!/runtime/test_swiss.py
+!/verify_offline.py
+!/LAB.md
+!/LAB.pt-BR.md
+!/LAB.es.md

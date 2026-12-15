@@ -1,5 +1,7 @@
 # Rebuild six runtime modules
 
+[Verify the Conference League draw without any game files](SWISS.md)
+
 Powered by FL ModStudio · [Changes and credits](../NOTICE.md)
 
 This developer build produces six DLLs and eight Lua files in a new private directory. It stops before installation. The full fl26brasil host, a compatible world and capacity settings are still required to play. Keep generated files out of Git.

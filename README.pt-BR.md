@@ -10,7 +10,7 @@
 
 [English](README.md) · [Português do Brasil](README.pt-BR.md) · [Español](README.es.md)
 
-**[▶ Jogar o MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Criar suas próprias ligas](WORLD.md)**
+**[▶ Jogar o MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Criar suas próprias ligas](WORLD.md)　·　[Primeira liga · tutorial sem o jogo](LAB.pt-BR.md)**
 
 [Compilar seis módulos](runtime/README.md) · [Calendário](calendar/README.md) · [Persistência da copa](persistence/README.md)
 
@@ -54,6 +54,8 @@ O mundo completo reúne **7.494 clubes**. O BobZ MegaPack CONMEBOL inclui **2.59
 | Capacidade | A revisão usada aceita 1.024 chaves de competição no modo ampliado | Estrutura para 4.096 chaves, ordenação ampliada e 262.144 perfis de crescimento por ID |
 
 **[Regulamentos](native/README.md#reproduce-the-pyramid) · [Copa nacional](native/README.md#build-the-nine-round-cup) · [Acesso continental](countries/README.md#libertadores-and-sudamericana) · [Virada de temporada](countries/README.md#installation-and-season-acceptance)**
+
+[Validar a base de dados](capacity/AUDIT.md) · [Mundial e Intercontinental](countries/WORLD_CUPS.md) · [Mandos da Conference League](runtime/SWISS.md)
 
 ~~~mermaid
 flowchart TD

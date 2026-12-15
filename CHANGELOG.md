@@ -16,3 +16,5 @@ Regulation slot mapper, exhaustive key checks, JSON vectors and a single-provide
 
 - Added the [six-module build](runtime/README.md), Lua changes, bridge checks and allocator regression.
 - Added group scheduling and cup persistence tests. Full host integration and in-game validation remain open.
+
+Added ten-table validation, the eight-season international tournament example and a standalone check for Conference League venues.

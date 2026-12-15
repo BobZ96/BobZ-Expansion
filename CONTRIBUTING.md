@@ -1,6 +1,6 @@
 # Contributing
 
-Create a branch from engine. Describe the football rule, an input that fails and the expected outcome. Include source attribution and an independent test using fictitious identifiers.
+Start with the [offline tutorial](LAB.md) and run `python -B verify_offline.py` in an x64 developer shell. Create a branch from engine. Describe the football rule, an input that fails and the expected outcome. Include source attribution and an independent test using fictitious identifiers.
 
 - Run the [C build](native/README.md) and [qualification examples](countries/README.md) for competition changes.
 - For generator changes follow the [capacity build](capacity/README.md) and report counts and checks without uploading generated patches.
