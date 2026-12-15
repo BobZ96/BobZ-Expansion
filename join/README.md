@@ -4,7 +4,7 @@ Powered by FL ModStudio. The original season registration engine and Lua loader 
 
 ## Build the Windows x64 DLL
 
-Use Python 3.10+ and Zig 0.15.2 on Windows. Supply your own local copies of these exact dependencies. The script reads them without modifying them. Other versions are rejected before writing output.
+Keep the full checkout, including [the shared participant mapper](../host/slots.py). For joint builds follow [the pair verification procedure](../host/NATIVE.md). Use Python 3.10+ and Zig 0.15.2 on Windows. Supply your own local copies of these exact dependencies. The script reads them without modifying them. Other versions are rejected before writing output.
 
 | File | Required SHA-256 |
 |---|---|

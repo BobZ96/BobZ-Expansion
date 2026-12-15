@@ -74,6 +74,9 @@ for name in ("fl26match", "fl26swiss", "fl26clubs", "fl26confgroups", "fl26compt
 if args.with_host:
     run(sys.executable, "-B", ROOT/"host/native_build.py", args.game, modules/"fl26swiss.dll",
         args.zig15, out/"host", *options)
+    sys.path.insert(0, str(ROOT/"host"))
+    from slots import check_pair
+    check_pair(modules, out/"host/fl26brasil.dll")
     print("Host built separately under host/. No installation performed.")
 else:
     print("Private module subset built. Review the host and world prerequisites before use.")

@@ -100,7 +100,7 @@ def main():
         parser.add_argument(key, type=lambda x: Path(x).resolve())
     parser.add_argument("--team-map", type=Path)
     args = parser.parse_args()
-    from slots import load_mapping, translate
+    from slots import fingerprint, load_mapping, translate
     mapping = load_mapping(args.team_map) if args.team_map else {}
     out = args.output
     if out.exists() or any(out.is_relative_to(p) for p in (
@@ -123,7 +123,8 @@ def main():
     subprocess.run([args.zig, "cc", "-shared", "-target", "x86_64-windows-gnu",
                     "-O2", "-s", "-o", dll, "fl26swiss.c", "-lkernel32"], cwd=src, check=True)
     receipt = dict(sha256=digest(dll.read_bytes()), game=GAME, swiss=SWISS,
-                   zig="0.15.2", fields=manifest["digest"], mapped_slots=len(mapping))
+                   zig="0.15.2", fields=manifest["digest"], mapped_slots=len(mapping),
+                   team_map=fingerprint(mapping))
     (out/"build.json").write_text(json.dumps(receipt, indent=2), encoding="utf8")
     print("Private host DLL SHA-256", receipt["sha256"])
     print("No installation performed. A compatible world and runtime validation are required.")

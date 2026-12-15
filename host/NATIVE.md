@@ -58,6 +58,12 @@ If you have already built the corrected Swiss DLL, the following command builds 
 python -B host/native_build.py ../game/FL_2027.exe ../trial/modules/fl26swiss.dll ../zig-0.15.2/zig.exe ../host-only --team-map ../slots.json
 ~~~
 
+### Check the two modules as a pair
+
+Keep the generated directory structure intact. The builder and the Lua bridge verifier read join/build.json beside the modules directory and host/build.json beside the host DLL. Each build records the SHA-256 of its own DLL and a digest of the ordered input and destination pairs. Reordering JSON properties is harmless. Swapping two destinations changes the digest even when the count stays the same.
+
+If either receipt is missing, rebuild both components from the same revision in a new private folder. A map mismatch means the inputs changed between builds or the two folders belong to different builds. A DLL mismatch means the file differs from the recorded output. Do not edit receipts to silence either failure. The checks establish consistency of local outputs. They cannot authenticate untrusted files or confirm that a destination exists in the world database.
+
 ## 4. Understand the source boundary
 
 The [source manifest](host_fields.json) pins 194 normalized source files. Its sites specify offsets in those UTF-8 source texts, with line endings normalized to LF. They are not game addresses. The field list refers to local dependency slices or named [project routines](host_fields.py). Across 200 regions, 191 are recovered from verified inputs and nine are assembled from project logic. The additional scalar sites reuse values from the same verified set. The builder checks the combined digest before substituting anything.

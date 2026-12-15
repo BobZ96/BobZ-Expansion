@@ -1,9 +1,9 @@
 from pathlib import Path
-import re,subprocess,sys,hashlib
+import re,subprocess,sys,hashlib,json
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"host"))
+from slots import fingerprint, load_mapping, translate
 mapping = {}
 if len(sys.argv) == 7 and sys.argv[5] == "--team-map":
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"host"))
-    from slots import load_mapping, translate
     mapping = load_mapping(Path(sys.argv[6]))
 elif len(sys.argv)!=5:
     sys.exit("build.py FL_2027.exe fl26swiss.dll zig.exe NEW_PRIVATE_DIR")
@@ -34,4 +34,7 @@ def run(*args):
 run(zig,'cc','-O2','-fno-sanitize=undefined','test_cal_exchange.c','-o','test_cal_exchange.exe')
 run(out/'test_cal_exchange.exe')
 run(zig,'cc','-shared','-target','x86_64-windows-gnu','-O2','-s','fl26join.c','-lkernel32','-o','fl26join.dll')
-print("Calendar checks passed. Private build SHA256",hashlib.sha256((out/'fl26join.dll').read_bytes()).hexdigest())
+receipt = dict(sha256=hashlib.sha256((out/"fl26join.dll").read_bytes()).hexdigest(),
+               team_map=fingerprint(mapping))
+(out/"build.json").write_text(json.dumps(receipt, indent=2), encoding="utf8")
+print("Calendar checks passed. Private build SHA256", receipt["sha256"])

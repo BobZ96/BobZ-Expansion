@@ -1,4 +1,5 @@
 """Translate synthetic host and Join keys consistently in a private build."""
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -54,3 +55,19 @@ def translate(text, mapping):
         return str(keys.get(int(match[1]), match[0]))
 
     return TOKEN.sub(replace, text)
+
+
+def fingerprint(mapping):
+    canonical = json.dumps(sorted(mapping.items()), separators=(",", ":"))
+    return hashlib.sha256(canonical.encode("ascii")).hexdigest()
+
+
+def check_pair(modules, host):
+    """Check local build receipts before loading either DLL."""
+    join = json.loads((modules.parent / "join/build.json").read_text(encoding="utf8"))
+    report = json.loads((host.parent / "build.json").read_text(encoding="utf8"))
+    if not join.get("team_map") or join["team_map"] != report.get("team_map"):
+        raise ValueError("Join and host use different team maps. Rebuild the pair together.")
+    for file, receipt in ((modules / "fl26join.dll", join), (host, report)):
+        if hashlib.sha256(file.read_bytes()).hexdigest() != receipt.get("sha256"):
+            raise ValueError("Build receipt mismatch for " + file.name)
