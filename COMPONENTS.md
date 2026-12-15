@@ -40,14 +40,16 @@ The [six native modules](https://github.com/BobZ96/Realistic-Master-League-Marke
 | fl26tecnicos | AI coach policy | Exact | Check appointments over multiple seasons. | C M |
 | fl26valor | Dynamic valuations | Different | Compare fee, salary and value separately. | C M |
 
-## Eight external or unresolved binaries
+## External dependencies and compatibility work
 
 | Component | Attribution and scope | Missing evidence and next step | Track |
 |---|---|---|---|
 | fl26compcache, fl26edit, fl26squadlist, fl26walk, fl26wm | Original Studio dependencies for cache, editing, lists, presentation and world handling. No BobZ96 source change claimed. | Obtain the matching Studio pack separately. Compare interfaces before upgrading. | A L, reference only |
 | anthem_jacket | No verified source or redistribution grant. | Identify the author and obtain permission before reuse. | C H, withheld |
-| fl26perf | Performance research and integration. Mixed provenance. | Recover grants and verify the exact build before publishing code. | C H, withheld |
-| fl26pk32fix | Compatibility integration of an external fix. | Establish redistribution rights and check high-slot behavior independently. | C H, withheld |
+| [FL26Perf](performance/README.md) | BobZ96. Native template and three Lua loaders. | Verify Sider startup and measure each optimization independently. | B H |
+| [LoadingFix](loading/README.md) | BobZ96. Four portable routines and a runtime wait change in FL26Perf. | Avoid overlapping Studio cache providers. | A M |
+| [FL26PK32Fix](pk32/README.md) | BobZ96 and Pedro Mendes. Duplicate ID lookup. | Determine the active provider and check extended rosters in a disposable career. | A H |
+| [Menu audio](utilities/audio/README.md) | BobZ96. UTF tables and playlist builder. | Supply authorized local templates and validate startup separately. | B M |
 
 ## Scripts, tools and test coverage
 

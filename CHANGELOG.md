@@ -1,5 +1,7 @@
 # Changelog
 
+Added [FL26Perf](performance/README.md), [LoadingFix](loading/README.md), [PK32Fix](pk32/README.md) and [menu audio tools](utilities/audio/README.md). The 0.5.0 planner also excludes the fast capacity loader.
+
 Added the parameterized Copa Verde draw, state and regional formats, host walkthrough and season recovery guide.
 
 ## Native source release

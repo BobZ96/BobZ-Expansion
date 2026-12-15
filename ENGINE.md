@@ -32,7 +32,7 @@ Use a synthetic world and two independent save copies. Advance across a promotio
 
 Upstream revision c0b8844463ea6c64b86bb08c20e335d2a6db030b reimplemented database wait removal, tactics search, player indexing and two career creation hashes in fl26compcache. Loading both providers risks duplicate changes even when one loads early. Use one owner.
 
-In PowerShell run `'fl26perf_boot.lua','fl26compcache.lua','fl26perf.lua' | python -IB profile_plan.py 0.5.0`. Only fl26compcache.lua should reach stdout. The planner accepts one Lua basename per line, preserves unrelated order and removes the two performance loaders and LoadingFix. This sacrifices other FL26Perf features. Unknown versions, duplicate retained modules and missing compcache fail before output. Running it twice yields the same list.
+In PowerShell run `'fl26perf_boot.lua','fl26compcache.lua','fl26perf.lua' | python -IB profile_plan.py 0.5.0`. Only fl26compcache.lua should reach stdout. The planner accepts one Lua basename per line, preserves unrelated order and removes both performance loaders, fl26caps_fast.lua and LoadingFix. Restore the matching Studio capacity loader manually if the fast loader was your only capacity provider. This sacrifices other FL26Perf features. Unknown versions, duplicate retained modules and missing compcache fail before output. Running it twice yields the same list.
 
 The version is supplied by the caller. Use only with a fresh profile from the named upstream revision. This tool cannot inspect an installed DLL, aliases, indirect loaders or an active process. Do not combine it with an existing performance pack. If the list fails, verify basenames and version before generating a new profile. No native co-loading is supported.
 

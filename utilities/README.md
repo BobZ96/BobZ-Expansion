@@ -1,5 +1,7 @@
 # Offline tools for patchmakers
 
+See [menu bank and playlist tools](audio/README.md) for synthetic UTF examples and local conversion.
+
 Powered by FL ModStudio · BobZ96 · [Developer tutorial](../LAB.md)
 
 Use Python 3.11+ with standard library modules. Run these commands from the root. They require no game files.

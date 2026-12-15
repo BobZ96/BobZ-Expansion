@@ -9,7 +9,7 @@ from profile_plan import plan
 class Integration(unittest.TestCase):
     def test_policy(self):
         cache = "fl26compcache.lua"
-        for name in ["FL26Perf.lua", "fl26perf_boot.lua", "LoadingFix.lua"]:
+        for name in ["FL26Perf.lua", "fl26perf_boot.lua", "LoadingFix.lua", "fl26caps_fast.lua"]:
             result = plan("0.5.0", [name, cache])
             self.assertEqual(result, [cache])
             self.assertEqual(plan("0.5.0", result), result)

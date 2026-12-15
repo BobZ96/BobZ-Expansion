@@ -14,7 +14,7 @@ def plan(version, lines):
             continue
         if not re.fullmatch(r"[A-Za-z0-9_-]+[.]lua", name, re.I | re.ASCII):
             raise ValueError("Expected one Lua basename per line.")
-        if name.lower() in {"fl26perf.lua", "fl26perf_boot.lua", "loadingfix.lua"}:
+        if name.lower() in {"fl26perf.lua", "fl26perf_boot.lua", "loadingfix.lua", "fl26caps_fast.lua"}:
             print("Excluded conflicting module", name, file=sys.stderr)
             continue
         if name.lower() in {x.lower() for x in result}:

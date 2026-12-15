@@ -41,6 +41,7 @@ El mundo completo reúne **7.494 clubes**. BobZ MegaPack CONMEBOL aporta **2.593
 | Comparar formatos nacionales | [CONMEBOL](countries/README.md) | Examina la clasificación y la renovación de participantes en los diez países. |
 | Ampliar la capacidad | [IDs](capacity/README.md) · [Motor](ENGINE.md) | Revisa los límites de identificadores, perfiles de crecimiento, registros y carreras. |
 | Comparar bases y examinar archivos de marcadores | [Herramientas locales](utilities/README.md) | Revisar coincidencias ambiguas y probar la conversión de texturas con datos ficticios. |
+| Rendimiento y consulta de plantillas | [FL26Perf](performance/README.md) · [LoadingFix](loading/README.md) · [PK32Fix](pk32/README.md) | [Audio del menú](utilities/audio/README.md) |
 | Carrera | [Ascenso](chain/README.md) · [Menús](career/README.md) | [Año en pantalla](year/README.md) · [Partes del cuerpo](body/README.md) |
 | Explorar fichajes | [Realistic Master League Market](https://github.com/BobZ96/Realistic-Master-League-Market) | Estudia los modelos experimentales de presupuesto, valoración y fichajes. |
 
