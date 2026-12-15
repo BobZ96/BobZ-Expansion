@@ -29,7 +29,7 @@ For the following DLLs, exact means the offline output matched the SHA-256 of th
 
 ## Market
 
-The [six native modules](https://github.com/BobZ96/Realistic-Master-League-Market) build privately with the supported executable and MSVC. The source edition uses generic inputs. The [offline lab](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/VALIDATION.md) covers selected policies. Previous RT-ML7 observations cover only loans, free agents, window timing and squad protection. They do not certify this build.
+The [six native modules](https://github.com/BobZ96/Realistic-Master-League-Market) build privately with the supported executable and [Zig 0.15.2](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/docs/BUILD.md). MSVC is used for the separate policy test. The source edition uses generic inputs. The [offline lab](https://github.com/BobZ96/Realistic-Master-League-Market/blob/main/VALIDATION.md) covers selected policies. Previous RT-ML7 observations cover only loans, free agents, window timing and squad protection. They do not certify this build.
 
 | Component | BobZ96 work | Build | Remaining check | Track |
 |---|---|---|---|---|
