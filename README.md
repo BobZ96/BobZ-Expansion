@@ -12,6 +12,8 @@
 
 **[▶ Play the MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Build your own leagues](WORLD.md)**
 
+[Build six modules](runtime/README.md) · [Calendar](calendar/README.md) · [Cup saves](persistence/README.md)
+
 </div>
 
 ## From state leagues to the continental stage

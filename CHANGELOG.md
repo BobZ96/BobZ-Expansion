@@ -9,3 +9,8 @@
 ## Earlier developer preview
 
 Regulation slot mapper, exhaustive key checks, JSON vectors and a single-provider module list planner.
+
+## Runtime source and offline verification
+
+- Added the [six-module build](runtime/README.md), Lua changes, bridge checks and allocator regression.
+- Added group scheduling and cup persistence tests. Full host integration and in-game validation remain open.

@@ -9,3 +9,5 @@ BobZ96 contributed the regulation slot logic, offline adapter, profile planner, 
 ## Native rules and capacity source
 
 The release includes BobZ rules extracted from fl26brasil, fl26join and the continental and country extensions, the capacity generator changes and examples invoking upstream tools. See native/README.md and countries/README.md for source boundaries. The format reader is adapted from Matozanato's pesdb and fl26world. The upstream source is pinned in capacity/README.md. The example host, digest checks, synthetic identifiers, documentation and portability changes were prepared for this distribution.
+
+The runtime additions derive from Matozanato and the FL Mod Studio contributors. BobZ96 adapted the match allocator and ported upstream POST_FNS (ed095ed) to the 0.4.1b binary layout, adjusted the Swiss grid and extended the selectors, registration, player generation, competition loader, calendar and cup persistence. Nissin contributed foundational Brazilian competition work. The six Lua deltas target 1da8ac5a5afe6b4e8514bfa8ef13d61715163bb3. Original binaries and private world data must be supplied separately.

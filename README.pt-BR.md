@@ -12,6 +12,8 @@
 
 **[▶ Jogar o MegaPack](https://discord.gg/StQqtk3G3M)　·　[⌘ Criar suas próprias ligas](WORLD.md)**
 
+[Compilar seis módulos](runtime/README.md) · [Calendário](calendar/README.md) · [Persistência da copa](persistence/README.md)
+
 </div>
 
 ## Das ligas estaduais às copas continentais
