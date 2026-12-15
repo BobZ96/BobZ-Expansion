@@ -18,6 +18,8 @@
 
 </div>
 
+[Matriz de componentes y validación](COMPONENTS.md)
+
 ## De las ligas estatales a las copas continentales
 
 ¿Cómo se asigna una plaza nacional si el campeón estatal ya jugará en una división superior la próxima temporada? Preguntas así guiaron el desarrollo del MegaPack CONMEBOL. BobZ Expansion comparte las reglas y el código de esas decisiones para que otros creadores puedan construir sus propias pirámides.

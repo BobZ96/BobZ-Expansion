@@ -8,3 +8,5 @@ Start with the [offline tutorial](LAB.md) and run `python -B verify_offline.py` 
 - Open [an issue](https://github.com/BobZ96/BobZ-Expansion/issues) with your toolchain, game version and reproduction. Mark offline evidence and game observations separately.
 
 Keep game files, databases, generated game code, player records, saves, private paths and archives out of every commit and attachment. Review the entire branch before submission. Add only individually reviewed source paths to the allowlist.
+
+Run `python -B audit_index.py` after staging each change. It reads the Git index, including forced additions. Review new allowlist entries and text manually for private data, ownership and licensing. This check cannot recognize every secret or audit earlier commits.

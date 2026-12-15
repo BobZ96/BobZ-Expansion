@@ -18,6 +18,8 @@
 
 </div>
 
+[Matriz de componentes e validação](COMPONENTS.md)
+
 ## Das ligas estaduais às copas continentais
 
 Como um campeão estadual pode conquistar uma vaga nacional se já disputará uma divisão superior na próxima temporada? Questões assim orientaram o desenvolvimento do MegaPack CONMEBOL. O BobZ Expansion compartilha as regras e o código dessas decisões para que outros criadores possam construir suas próprias pirâmides.

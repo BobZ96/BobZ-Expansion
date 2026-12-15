@@ -18,6 +18,8 @@
 
 </div>
 
+[Component matrix and validation](COMPONENTS.md)
+
 ## From state leagues to the continental stage
 
 How can a state champion enter a national division next season if a higher division already claimed its place? Questions like this shaped MegaPack CONMEBOL. BobZ Expansion shares the rules and code behind those decisions so patchmakers can build their own football systems.
