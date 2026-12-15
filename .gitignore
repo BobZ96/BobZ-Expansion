@@ -386,3 +386,16 @@
 !/COMPONENTS.md
 !/audit_index.py
 !/capacity/test_pyramid.py
+!/career/test_records.c
+!/capacity/assemble.py
+!/capacity/test_assemble.py
+!/capacity/ASSEMBLE.md
+!/capacity/test_growthprof.py
+!/capacity/test_lookup.py
+!/calendar/audit_calendar.py
+!/calendar/test_audit_calendar.py
+!/calendar/AUDIT.md
+!/national/
+!/national/mundial.py
+!/national/test_mundial.py
+!/national/README.md

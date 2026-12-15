@@ -8,9 +8,11 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 PYTHON = ("test_tools.py", "capacity/test_audit.py", "countries/test_clubes.py",
-          "runtime/test_swiss.py")
+          "runtime/test_swiss.py", "calendar/test_audit_calendar.py", "national/test_mundial.py",
+          "capacity/test_assemble.py")
 NATIVE = ("check.c", "native/season.c", "native/test_verde.c", "countries/routes_test.c",
-          "calendar/test_calendar.c", "calendar/test_group_fixture.c", "persistence/test_store.c")
+          "calendar/test_calendar.c", "calendar/test_group_fixture.c", "persistence/test_store.c",
+          "career/test_records.c")
 
 
 def main():
@@ -31,7 +33,7 @@ def main():
             subprocess.run(["cl", "/nologo", "/std:c11", "/utf-8", "/UNDEBUG", str(path)],
                            cwd=temp, env=env, check=True)
             subprocess.run([Path(temp) / (path.stem + ".exe")], cwd=temp, check=True)
-    print("Four Python suites and seven C programs passed offline.")
+    print(f"{len(PYTHON)} Python suites and {len(NATIVE)} C programs passed offline.")
 
 
 if __name__ == "__main__":

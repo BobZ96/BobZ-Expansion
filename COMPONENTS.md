@@ -68,3 +68,9 @@ Keep the full identifier and its storage slot separate. For a synthetic regressi
 For a generated capacity cache, change a source byte without changing length. Invalidate the cache when the source checksum changes. Then corrupt the payload alone and require the payload checksum to reject it. Fall back to the original reader in both cases. Checksums detect stale data and accidental corruption. They do not authenticate downloads.
 
 LoadingFix and the newer Studio cache overlap. Start with a single provider. For fast-forward behavior see the Crow / KonEllin credit in [NOTICE](NOTICE.md). No fast-forward module, third-party cache, private world, installer or save is included.
+
+### Additional offline tools
+
+- [Assemble a world](capacity/ASSEMBLE.md) uses ten validated tables, preserves the baseline and checks input hashes before publishing to a new local folder. Track B, medium complexity.
+- [Audit a calendar](calendar/AUDIT.md) checks private fixture exports for duplicate bookings and possible international conflicts. It cannot confirm call-ups. Track B, medium complexity.
+- [National tournaments](national/README.md) separates a 48-team draw, ranking and knockout routing from private eligibility data. Track C, high complexity. No native season claim.

@@ -58,3 +58,20 @@ The isolated generation produced 8130 changes including 92 CID changes and 40 gr
 Use an independent QA profile with matching Mod Studio modules. Identify the active caps loader, archive its old file outside the loaded directory and use the newly generated Lua as its sole input under the name the profile expects. Do not stack it with caps_fast, a cached set or another loader. A larger match table requires the corresponding wide match allocator. The complete allocator and every dependent native consumer are not bundled here. Keep the generated profile offline until your host supports the widths. Do not import a save made with the old layout.
 
 The production sources were adapted for distribution. Old bytes for the 58 sort changes come from the local executable and are checked by digest. Growth checks compare digests of decoded instructions. The replacement logic remains in the source. The builder limit and boundary tests were aligned with the new key width. On signature, overlap or layout failure stop and compare the exact checkout, dependencies and executable.
+
+## 4. Exercise the generated set in memory
+
+Use the exact detached executable from step 1 and the paired outputs of step 2. Use a fresh Studio clone so each pattern selects one file. Only use a set you generated yourself. Keep Python assertions enabled.
+
+~~~powershell
+python -m pip install pefile unicorn==2.1.4
+$sets = @(Get-ChildItem patches/*gp262144*.json)
+$profiles = @(Get-ChildItem sider/*gp262144*.lua)
+if ($sets.Count -ne 1 -or $profiles.Count -ne 1) { throw 'Select one matching pair' }
+python -B ../BobZ-Expansion/capacity/test_growthprof.py $sets[0].FullName
+python -B ../BobZ-Expansion/capacity/test_lookup.py $env:FL26_EXE $profiles[0].FullName
+~~~
+
+The [growth test](test_growthprof.py) checks the guard sites with synthetic handles, copies the region back after clearing it and tests the two constructors and reset. Require zero failures and a growth section in the JSON. A control run without that section exercises only the original guards. The [regulation test](test_lookup.py) checks 31 and 2,000 records, including high keys. It samples mode 2 and checks every supplied key in mode 0. Missing keys must resolve to the empty record. These tests execute selected routines in Unicorn. They cannot establish save compatibility or season stability.
+
+Next, [assemble an append-only export](ASSEMBLE.md) and [measure calendar conflicts](../calendar/AUDIT.md) before native QA.

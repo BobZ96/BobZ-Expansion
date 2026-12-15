@@ -144,3 +144,5 @@ Start a new Master League. Inspect registered clubs, group standings, dates and 
 4. Compare lpf_trocar, asc_ec_trocar and apf_bc_trocar. Argentina takes separate arrays of relegated and promoted IDs. Ecuador and the Paraguayan B/C boundary take four IDs with promoted teams first. Each swaps the full career references in place after checking both sources. The Paraguayan B/C helper is separate from the Intermedia geographic rule.
 
 For host integration include the header once at the corresponding definitions in a compatible source tree. Remove the old definitions of these same functions there. Supply the actual host's registration lookup, titleholders, access table, retained standings and calendar. The example's key function invents row numbers and must never be used in a career. The test bypasses the live team array, so it cannot validate row movement, writing the final groups, third-phase loser routing or save persistence.
+
+[Build a 48-team national tournament](../national/README.md)

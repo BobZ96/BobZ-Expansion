@@ -11,3 +11,5 @@ A draw may fill existing fixtures without adding a booking. Keep one zero-initia
 ## Group fixture regression
 
 From this directory run `cl /nologo /std:c11 /utf-8 test_group_fixture.c` and then `.\test_group_fixture.exe`. The synthetic calendar checks draw changes, match spacing and placement conflicts. The host supplies the real window predicate.
+
+[Audit an exported fixture list](AUDIT.md)

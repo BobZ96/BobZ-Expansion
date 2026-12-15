@@ -17,7 +17,7 @@ Use a scratch copy of the input. Set flags to 0 and repeat the pipeline with the
 
 ## Run the native rules
 
-Open an x64 Visual Studio 2022 Developer PowerShell with the C++ build tools. Run `python -B verify_offline.py` at the root. The [runner](verify_offline.py) builds seven C programs in a temporary directory and runs four Python suites. If cl is unavailable, open the developer shell or stay with the Python checks.
+Open an x64 Visual Studio 2022 Developer PowerShell with the C++ build tools. Run `python -B verify_offline.py` at the root. The [runner](verify_offline.py) builds eight C programs in a temporary directory and runs seven Python suites. If cl is unavailable, open the developer shell or stay with the Python checks.
 
 ## Build your own season
 
