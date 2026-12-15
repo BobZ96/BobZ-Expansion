@@ -452,3 +452,10 @@
 !/studio050/probe_cids.py
 !/studio050/README.md
 !/studio050/test_playoff.c
+!/.github/
+!/AGENTS.md
+!/integration_check.py
+!/test_integration_check.py
+!/CLAUDE.md
+!/GEMINI.md
+!/.github/copilot-instructions.md

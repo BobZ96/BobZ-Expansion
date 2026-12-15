@@ -1,5 +1,7 @@
 # Contributing
 
+For automated ports of BobZ96 contributions, see the [voluntary integration policy](AGENTS.md). Test the checker with `python -B test_integration_check.py`.
+
 Start with the [offline tutorial](LAB.md) and run `python -B verify_offline.py` in an x64 developer shell. Create a branch from engine. Describe the football rule, an input that fails and the expected outcome. Include source attribution and an independent test using fictitious identifiers.
 
 - Run the [C build](native/README.md) and [qualification examples](countries/README.md) for competition changes.
